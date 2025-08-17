@@ -1,0 +1,376 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+
+.custom_container {
+    max-width: 1278px !important;
+}
+
+body {
+    font-family: "Geist", sans-serif !important;
+}
+
+:root {
+    --primary-orange: #EA580C;
+    --primary-blue: #2c3e50;
+    --text-light: #6c757d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 0;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.brand-text h4 {
+    font-size: 1.5rem;
+    margin: 0;
+    color: #2c3e50;
+    font-weight: 800;
+}
+
+.brand-text p {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+.navbar-nav .nav-link {
+    color: #2c3e50;
+    font-weight: 500;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+    padding: 0 !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--primary-orange);
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-orange);
+    transition: all 0.3s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary-orange);
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+
+.login-btn {
+    background-color: var(--primary-orange);
+    color: white;
+    border: none;
+    padding: 0.5rem 2rem;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.login-btn:hover {
+    background-color: #af4105;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(255, 107, 53, 0.3);
+    color: white;
+}
+
+.language-selector {
+    background-color: transparent;
+    border: 1px solid #ddd;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    color: #2c3e50;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    min-width: 110px;
+}
+
+.language-selector:hover {
+    border-color: var(--primary-orange);
+}
+
+.language-selector:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Indian Flag Strip */
+.flag-strip {
+    height: 4px;
+    background: linear-gradient(to right,
+            #ff9933 33.33%,
+            #ffffff 33.33% 66.66%,
+            #138808 66.66%);
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    background-image: url("https://storage.googleapis.com/uxpilot-auth.appspot.com/86f296d3c3-003ef6cdb4fdda832d62.png");
+    background-size: cover;
+    background-position: top;
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #1b2e64e3;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 95%;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    max-width: 620px;
+}
+
+.admission-btn {
+    background-color: var(--primary-orange);
+    color: white;
+    padding: 1rem 2.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.125rem;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
+}
+
+.admission-btn:hover {
+    background-color: #af4105;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+
+.principal-section {
+    background-color: #fff;
+    position: relative;
+}
+
+.principal-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Common Heading & Paragraph Styles - Reusable across sections */
+.section-heading {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 12px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-para {
+    font-size: 1.125rem;
+    line-height: 140%;
+    font-weight: 500;
+    color: #6c757d;
+    margin-bottom: 1.5rem;
+}
+
+.principal-name {
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.principal-designation {
+    color: var(--primary-orange);
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+@media (min-width:1200px) {
+    .main_parent {
+        min-height: 100vh;
+    }
+}
+
+@media (max-width: 1199.98px) {
+
+    .navbar-brand {
+        gap: 8px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+        max-width: 520px;
+        margin-bottom: 24px;
+    }
+
+    .brand-text h4 {
+        font-size: 1rem;
+    }
+
+    .brand-text p {
+        font-size: 12px;
+    }
+
+    .brand-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .admission-btn {
+        font-size: 16px;
+        padding: 12px 28px;
+    }
+
+    .principal-img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .section-para {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .navbar-nav .nav-link {
+        font-size: 20px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+        border-top: 1px solid #eee;
+        margin-top: 8px;
+    }
+
+    .navbar-nav .nav-link::after {
+        display: none;
+    }
+
+    .navbar-actions {
+        justify-content: center;
+        padding: 1rem 0;
+        gap: 1rem;
+    }
+
+    .principal-img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .section-heading {
+        font-size: 2rem;
+    }
+
+    .section-para {
+        font-size: 14px;
+    }
+
+    .principal-name {
+        font-size: 1.125rem;
+    }
+}
+
+@media (max-width:767.98px) {
+    .principal-section {
+        padding: 3rem 0;
+    }
+
+    .principal-img {
+        width: 180px;
+        height: 180px;
+        margin: 0 auto;
+    }
+
+    .section-heading {
+        font-size: 1.75rem;
+        text-align: center;
+    }
+}
+
+
+@media (max-width:575.98px) {
+    .hero-content h1 {
+        font-size: 32px;
+        margin-bottom: 12px;
+        line-height: 110%;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    .admission-btn {
+        font-size: 14px;
+        padding: 12px 24px;
+    }
+
+    .principal-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .section-heading {
+        font-size: 1.5rem;
+    }
+}

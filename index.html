@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sarvodaya Vidyalaya - Excellence in Education</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <style>
+      /* Mobile Sidebar Styles */
+      .mobile-menu-toggle {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 1rem;
+        color: #2c3e50;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .mobile-menu-toggle:hover {
+        color: var(--primary-orange);
+      }
+
+      .mobile-sidebar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 300px;
+        height: 100vh;
+        background: white;
+        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+        z-index: 1050;
+        transition: all 0.3s ease-in-out;
+        overflow-y: auto;
+      }
+
+      .mobile-sidebar.active {
+        left: 0;
+      }
+
+      .sidebar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 1040;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .sidebar-overlay.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .sidebar-header {
+        padding: 1rem;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .sidebar-close {
+        background: none;
+        border: none;
+        font-size: 1rem;
+        color: #6c757d;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .sidebar-close:hover {
+        color: var(--primary-orange);
+        transform: rotate(90deg);
+      }
+
+      .sidebar-nav {
+        padding: 1rem;
+      }
+
+      .sidebar-nav .nav-link {
+        display: block;
+        padding: 0.75rem 0;
+        color: #2c3e50;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1.1rem;
+        transition: all 0.3s ease-in-out;
+        border-bottom: 1px solid #f0f0f0;
+      }
+
+      .sidebar-nav .nav-link:hover {
+        color: var(--primary-orange);
+        padding-left: 10px;
+      }
+
+      .sidebar-nav .nav-link.active {
+        color: var(--primary-orange);
+      }
+
+      .sidebar-actions {
+        padding: 1rem;
+        border-top: 1px solid #eee;
+      }
+
+      .sidebar-actions .login-btn {
+        width: 100%;
+        margin-bottom: 1rem;
+      }
+
+      .sidebar-actions .language-selector {
+        width: 100%;
+      }
+
+      /* Hide hamburger icon */
+      .navbar-toggler {
+        display: none !important;
+      }
+
+      @media (max-width: 991.98px) {
+        .mobile-menu-toggle {
+          display: block;
+        }
+
+        .navbar-nav,
+        .navbar-actions {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="main_parent flex-column d-flex">
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container custom_container py-2">
+          <a class="navbar-brand" href="/">
+            <img
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+              alt="Sarvodaya Vidyalaya"
+              class="brand-logo"
+            />
+            <div class="brand-text">
+              <h4>Sarvodaya Vidyalaya</h4>
+              <p>Excellence in Education</p>
+            </div>
+          </a>
+
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-menu-toggle" onclick="toggleSidebar()">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+
+          <!-- Desktop Navigation -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Academics</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Admissions</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+
+            <div
+              class="navbar-actions d-flex align-items-center gap-2 gap-xl-3"
+            >
+              <button class="btn login-btn">Login</button>
+              <select class="form-select language-selector w-auto">
+                <option>English</option>
+                <option>हिंदी</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Mobile Sidebar -->
+      <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
+      <div class="mobile-sidebar">
+        <div class="sidebar-header">
+          <div class="d-flex align-items-center gap-2">
+            <img
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+              alt="Sarvodaya Vidyalaya"
+              style="width: 40px; height: 40px; border-radius: 50%"
+            />
+            <div>
+              <h6 class="mb-0" style="font-weight: 700">Sarvodaya Vidyalaya</h6>
+              <small class="text-muted">Excellence in Education</small>
+            </div>
+          </div>
+          <button class="sidebar-close" onclick="toggleSidebar()">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a class="nav-link active" href="#">Home</a>
+          <a class="nav-link" href="#">About</a>
+          <a class="nav-link" href="#">Academics</a>
+          <a class="nav-link" href="#">Admissions</a>
+          <a class="nav-link" href="#">Gallery</a>
+          <a class="nav-link" href="#">Contact</a>
+        </nav>
+
+        <div class="sidebar-actions">
+          <button class="btn login-btn">Login</button>
+          <select class="form-select language-selector">
+            <option>English</option>
+            <option>हिंदी</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Indian Flag Strip -->
+      <div class="flag-strip"></div>
+
+      <!-- Hero Section -->
+      <section class="hero-section flex-grow-1">
+        <div class="hero-overlay"></div>
+        <div class="container custom_container">
+          <div class="hero-content py-4 py-sm-5 my-5 py-xl-0 my-xl-0">
+            <h1>Nurturing Tomorrow's<br />Leaders</h1>
+            <p>
+              Providing quality education with Indian values and modern teaching
+              methods for holistic development of every child.
+            </p>
+            <a href="#" class="admission-btn">View Admissions</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <section class="principal-section py-5">
+      <div class="container custom_container py-xl-4">
+        <div
+          class="d-flex flex-column flex-sm-row align-items-center gap-3 gap-sm-4 gap-xl-5"
+        >
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400"
+              alt="Dr. Priya Sharma"
+              class="principal-img"
+            />
+          </div>
+          <div class="w-full ps-xl-3 text-center text-sm-start">
+            <h2 class="section-heading">Principal's Welcome</h2>
+            <p class="section-para">
+              "Welcome to Sarvodaya Vidyalaya, where we believe every child has
+              the potential to excel. Our dedicated faculty and comprehensive
+              curriculum ensure that students not only achieve academic
+              excellence but also develop strong moral values and leadership
+              qualities."
+            </p>
+            <div class="principal-info">
+              <h5 class="principal-name mb-1">Dr. Priya Sharma</h5>
+              <p class="principal-designation">Principal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      function toggleSidebar() {
+        const sidebar = document.querySelector(".mobile-sidebar");
+        const overlay = document.querySelector(".sidebar-overlay");
+        const body = document.body;
+
+        sidebar.classList.toggle("active");
+        overlay.classList.toggle("active");
+
+        // Prevent body scroll when sidebar is open
+        if (sidebar.classList.contains("active")) {
+          body.style.overflow = "hidden";
+        } else {
+          body.style.overflow = "";
+        }
+      }
+
+      // Close sidebar when clicking on a link
+      document.querySelectorAll(".sidebar-nav .nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          toggleSidebar();
+        });
+      });
+    </script>
+  </body>
+</html>
