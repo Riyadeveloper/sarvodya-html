@@ -10,7 +10,8 @@ body {
 
 :root {
     --primary-orange: #EA580C;
-    --primary-blue: #2c3e50;
+    --primary-blue: #2563EB;
+    --primary-green: #16A34A;
     --text-light: #6c757d;
 }
 
@@ -224,6 +225,145 @@ body {
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
 
+/* Notices & Events Section */
+.notices-events-section {
+    background-color: #fff;
+}
+
+/* Notices Styles */
+.notices-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.notice-item {
+    padding: 12px 20px;
+    border-left: 4px solid;
+    transition: all 0.3s ease-in-out;
+}
+
+.notice-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.notice-item.border-orange {
+    border-left-color: var(--primary-orange);
+}
+
+.notice-item.border-blue {
+    border-left-color: #2563EB;
+}
+
+.notice-item.border-green {
+    border-left-color: var(--primary-green);
+}
+
+.notice-item.border-purple {
+    border-left-color: #9333EA;
+}
+
+.notice-date {
+    font-size: 14px;
+    color: #6c757d;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.notice-desc {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* Events Styles */
+.events-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.event-card {
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.event-card-1 {
+    background-color: #FFEDD5;
+}
+
+.event-card-1 .event-date-badge {
+    background-color: var(--primary-orange);
+}
+
+.event-card-1 .event-time {
+    color: var(--primary-orange);
+}
+
+.event-card-2 {
+    background-color: #DBEAFE;
+}
+
+.event-card-2 .event-date-badge {
+    background-color: var(--primary-blue);
+}
+
+.event-card-2 .event-time {
+    color: var(--primary-blue);
+}
+
+.event-card-3 {
+    background-color: #DCFCE7;
+}
+
+.event-card-3 .event-date-badge {
+    background-color: var(--primary-green);
+}
+
+.event-card-3 .event-time {
+    color: var(--primary-green);
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.event-date-badge {
+    color: white;
+    border-radius: 40px;
+    padding: 4px 12px;
+    text-align: center;
+}
+
+.date-month {
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.event-desc {
+    font-weight: 500;
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+}
+
+.event-time {
+    font-weight: 500;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
 /* Common Heading & Paragraph Styles - Reusable across sections */
 .section-heading {
     font-size: 32px;
@@ -242,14 +382,14 @@ body {
     margin-bottom: 1.5rem;
 }
 
-.principal-name {
+.card-heading {
     color: #2c3e50;
     font-weight: 600;
     font-size: 1.25rem;
     margin-bottom: 0.25rem;
 }
 
-.principal-designation {
+.card-desc {
     color: var(--primary-orange);
     font-weight: 500;
     margin-bottom: 0;
@@ -309,6 +449,15 @@ body {
     .info-card {
         margin: 0 -8px;
     }
+
+    .notice-item,
+    .event-card {
+        padding: 16px;
+    }
+
+    .section-heading {
+        font-size: 28px;
+    }
 }
 
 @media (max-width: 991.98px) {
@@ -337,20 +486,24 @@ body {
         height: 200px;
     }
 
-    .section-heading {
-        font-size: 2rem;
-    }
-
     .section-para {
         font-size: 14px;
     }
 
-    .principal-name {
+    .card-heading {
         font-size: 1.125rem;
     }
 
     .info-card {
         margin: 0;
+    }
+
+    .section-heading {
+        font-size: 26px;
+    }
+
+    .events-wrapper {
+        gap: 16px;
     }
 }
 
@@ -370,8 +523,24 @@ body {
         text-align: center;
     }
 
-    .principal-designation {
+    .card-desc {
         font-size: 14px;
+    }
+
+    .event-header {
+        gap: 16px;
+    }
+
+    .event-date-badge {
+        font-size: 14px;
+    }
+
+    .date-month {
+        font-size: 12px;
+    }
+
+    .event-time {
+        font-size: 13px;
     }
 }
 
@@ -405,5 +574,24 @@ body {
     .info-card {
         max-width: 400px;
         margin: auto;
+    }
+
+    .notice-item,
+    .event-card {
+        padding: 14px;
+    }
+
+    .card-heading {
+        font-size: 16px;
+    }
+
+    .notice-desc,
+    .event-desc,
+    .notice-date {
+        font-size: 13px;
+    }
+
+    .event-header {
+        gap: 12px;
     }
 }
