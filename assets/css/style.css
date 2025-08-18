@@ -219,7 +219,8 @@ body {
 }
 
 .info-cards-section,
-.school-gallery-section {
+.school-gallery-section,
+.reviews-section {
     background-color: #F9FAFB;
 }
 
@@ -381,6 +382,12 @@ body {
 .achievements-card img {
     height: 200px;
     object-fit: cover;
+}
+
+.user-img {
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
 }
 
 /* Common Heading & Paragraph Styles - Reusable across sections */
