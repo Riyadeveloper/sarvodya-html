@@ -209,6 +209,21 @@ body {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
+.info-cards-section {
+    background-color: #F9FAFB;
+}
+
+.info-card {
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
 /* Common Heading & Paragraph Styles - Reusable across sections */
 .section-heading {
     font-size: 32px;
@@ -238,6 +253,7 @@ body {
     color: var(--primary-orange);
     font-weight: 500;
     margin-bottom: 0;
+    font-size: 16px;
 }
 
 @media (min-width:1200px) {
@@ -289,6 +305,10 @@ body {
         font-size: 16px;
         margin-bottom: 12px;
     }
+
+    .info-card {
+        margin: 0 -8px;
+    }
 }
 
 @media (max-width: 991.98px) {
@@ -328,6 +348,10 @@ body {
     .principal-name {
         font-size: 1.125rem;
     }
+
+    .info-card {
+        margin: 0;
+    }
 }
 
 @media (max-width:767.98px) {
@@ -344,6 +368,10 @@ body {
     .section-heading {
         font-size: 1.75rem;
         text-align: center;
+    }
+
+    .principal-designation {
+        font-size: 14px;
     }
 }
 
@@ -372,5 +400,10 @@ body {
 
     .section-heading {
         font-size: 1.5rem;
+    }
+
+    .info-card {
+        max-width: 400px;
+        margin: auto;
     }
 }
