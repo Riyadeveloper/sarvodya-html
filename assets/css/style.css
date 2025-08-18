@@ -21,6 +21,10 @@ body {
     box-sizing: border-box;
 }
 
+.bg-primary-blue {
+    background-color: var(--primary-blue) !important;
+}
+
 /* Navbar Styles */
 .navbar {
     background-color: #fff;
@@ -210,7 +214,8 @@ body {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-.info-cards-section {
+.info-cards-section,
+.school-gallery-section {
     background-color: #F9FAFB;
 }
 
@@ -446,7 +451,8 @@ body {
         margin-bottom: 12px;
     }
 
-    .info-card {
+    .info-card,
+    .school-gallery-section article {
         margin: 0 -8px;
     }
 
@@ -494,7 +500,8 @@ body {
         font-size: 1.125rem;
     }
 
-    .info-card {
+    .info-card,
+    .school-gallery-section article {
         margin: 0;
     }
 
@@ -593,5 +600,9 @@ body {
 
     .event-header {
         gap: 12px;
+    }
+
+    .school-gallery-section .col-6 {
+        padding: 0 8px;
     }
 }
