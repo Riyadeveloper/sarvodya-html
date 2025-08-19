@@ -11,133 +11,6 @@
       crossorigin="anonymous"
     />
     <link rel="stylesheet" href="./assets/css/style.css" />
-    <style>
-      /* Mobile Sidebar Styles */
-      .mobile-menu-toggle {
-        display: none;
-        background: none;
-        border: none;
-        font-size: 1rem;
-        color: #2c3e50;
-        cursor: pointer;
-        transition: all 0.3s ease-in-out;
-      }
-
-      .mobile-menu-toggle:hover {
-        color: var(--primary-orange);
-      }
-
-      .mobile-sidebar {
-        position: fixed;
-        top: 0;
-        left: -100%;
-        width: 300px;
-        height: 100vh;
-        background: white;
-        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
-        z-index: 1050;
-        transition: all 0.3s ease-in-out;
-        overflow-y: auto;
-      }
-
-      .mobile-sidebar.active {
-        left: 0;
-      }
-
-      .sidebar-overlay {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: rgba(0, 0, 0, 0.5);
-        z-index: 1040;
-        opacity: 0;
-        visibility: hidden;
-        transition: all 0.3s ease-in-out;
-      }
-
-      .sidebar-overlay.active {
-        opacity: 1;
-        visibility: visible;
-      }
-
-      .sidebar-header {
-        padding: 1rem;
-        border-bottom: 1px solid #eee;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-      }
-
-      .sidebar-close {
-        background: none;
-        border: none;
-        font-size: 1rem;
-        color: #6c757d;
-        cursor: pointer;
-        transition: all 0.3s ease-in-out;
-      }
-
-      .sidebar-close:hover {
-        color: var(--primary-orange);
-        transform: rotate(90deg);
-      }
-
-      .sidebar-nav {
-        padding: 1rem;
-      }
-
-      .sidebar-nav .nav-link {
-        display: block;
-        padding: 0.75rem 0;
-        color: #2c3e50;
-        text-decoration: none;
-        font-weight: 500;
-        font-size: 1.1rem;
-        transition: all 0.3s ease-in-out;
-        border-bottom: 1px solid #f0f0f0;
-      }
-
-      .sidebar-nav .nav-link:hover {
-        color: var(--primary-orange);
-        padding-left: 10px;
-      }
-
-      .sidebar-nav .nav-link.active {
-        color: var(--primary-orange);
-      }
-
-      .sidebar-actions {
-        padding: 1rem;
-        border-top: 1px solid #eee;
-      }
-
-      .sidebar-actions .login-btn {
-        width: 100%;
-        margin-bottom: 1rem;
-      }
-
-      .sidebar-actions .language-selector {
-        width: 100%;
-      }
-
-      /* Hide hamburger icon */
-      .navbar-toggler {
-        display: none !important;
-      }
-
-      @media (max-width: 991.98px) {
-        .mobile-menu-toggle {
-          display: block;
-        }
-
-        .navbar-nav,
-        .navbar-actions {
-          display: none !important;
-        }
-      }
-    </style>
   </head>
   <body>
     <main class="main_parent flex-column d-flex">
@@ -622,7 +495,9 @@
         <div class="row">
           <!-- School Info -->
           <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
-            <div class="footer-brand d-flex align-items-center gap-2 mb-2 mb-sm-3">
+            <div
+              class="footer-brand d-flex align-items-center gap-2 mb-2 mb-sm-3"
+            >
               <img
                 src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
                 alt="Sarvodaya Vidyalaya"
@@ -737,30 +612,6 @@
       integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
       crossorigin="anonymous"
     ></script>
-
-    <script>
-      function toggleSidebar() {
-        const sidebar = document.querySelector(".mobile-sidebar");
-        const overlay = document.querySelector(".sidebar-overlay");
-        const body = document.body;
-
-        sidebar.classList.toggle("active");
-        overlay.classList.toggle("active");
-
-        // Prevent body scroll when sidebar is open
-        if (sidebar.classList.contains("active")) {
-          body.style.overflow = "hidden";
-        } else {
-          body.style.overflow = "";
-        }
-      }
-
-      // Close sidebar when clicking on a link
-      document.querySelectorAll(".sidebar-nav .nav-link").forEach((link) => {
-        link.addEventListener("click", () => {
-          toggleSidebar();
-        });
-      });
-    </script>
+    <script src="./assets/js/main.js"></script>
   </body>
 </html>

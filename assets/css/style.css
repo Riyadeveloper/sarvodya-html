@@ -29,6 +29,121 @@ body {
     transition: all 0.3s ease-in-out;
 }
 
+/* Mobile Sidebar Styles */
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    color: #2c3e50;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.mobile-menu-toggle:hover {
+    color: var(--primary-orange);
+}
+
+.mobile-sidebar {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 300px;
+    height: 100vh;
+    background: white;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 1050;
+    transition: all 0.3s ease-in-out;
+    overflow-y: auto;
+}
+
+.mobile-sidebar.active {
+    left: 0;
+}
+
+.sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1040;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.sidebar-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sidebar-header {
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar-close {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    color: #6c757d;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.sidebar-close:hover {
+    color: var(--primary-orange);
+    transform: rotate(90deg);
+}
+
+.sidebar-nav {
+    padding: 1rem;
+}
+
+.sidebar-nav .nav-link {
+    display: block;
+    padding: 0.75rem 0;
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: all 0.3s ease-in-out;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.sidebar-nav .nav-link:hover {
+    color: var(--primary-orange);
+    padding-left: 10px;
+}
+
+.sidebar-nav .nav-link.active {
+    color: var(--primary-orange);
+}
+
+.sidebar-actions {
+    padding: 1rem;
+    border-top: 1px solid #eee;
+}
+
+.sidebar-actions .login-btn {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.sidebar-actions .language-selector {
+    width: 100%;
+}
+
+/* Hide hamburger icon */
+.navbar-toggler {
+    display: none !important;
+}
+
 /* Navbar Styles */
 .navbar {
     background-color: #fff;
@@ -220,7 +335,8 @@ body {
 
 .info-cards-section,
 .school-gallery-section,
-.reviews-section {
+.reviews-section,
+.criteria-section {
     background-color: #F9FAFB;
 }
 
@@ -437,6 +553,7 @@ body {
     color: #e2e8f0;
     transition: all 0.3s ease-in-out;
 }
+
 .footer-heading {
     font-size: 1.125rem;
     font-weight: 600;
@@ -453,9 +570,11 @@ body {
 .footer-links li {
     margin-bottom: 12px;
 }
-.social-links a:hover{
+
+.social-links a:hover {
     color: var(--primary-orange);
 }
+
 .footer-links a {
     color: #cbd5e1;
     text-decoration: none;
@@ -483,6 +602,7 @@ body {
     flex-shrink: 0;
     margin-top: 2px;
 }
+
 .footer-links a::after {
     content: "";
     position: absolute;
@@ -510,7 +630,6 @@ body {
     color: #2c3e50;
     margin-bottom: 12px;
     position: relative;
-    display: inline-block;
 }
 
 .section-para {
@@ -605,6 +724,15 @@ body {
 }
 
 @media (max-width: 991.98px) {
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .navbar-nav,
+    .navbar-actions {
+        display: none !important;
+    }
+
     .navbar-nav .nav-link {
         font-size: 20px;
     }
