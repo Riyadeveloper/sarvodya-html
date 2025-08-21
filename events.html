@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sarvodaya Vidyalaya - School Events</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/admission.css" />
+    <link rel="stylesheet" href="./assets/css/events.css" />
+  </head>
+  <body>
+    <main>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container custom_container py-2">
+          <a class="navbar-brand" href="/">
+            <img
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+              alt="Sarvodaya Vidyalaya"
+              class="brand-logo"
+            />
+            <div class="brand-text">
+              <h4>Sarvodaya Vidyalaya</h4>
+              <p>Excellence in Education</p>
+            </div>
+          </a>
+
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-menu-toggle" onclick="toggleSidebar()">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+
+          <!-- Desktop Navigation -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="/">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Academics</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Admissions</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact</a>
+              </li>
+            </ul>
+
+            <div
+              class="navbar-actions d-flex align-items-center gap-2 gap-xl-3"
+            >
+              <button class="btn login-btn">Login</button>
+              <select class="form-select language-selector w-auto">
+                <option>English</option>
+                <option>हिंदी</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Mobile Sidebar -->
+      <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
+      <div class="mobile-sidebar">
+        <div class="sidebar-header">
+          <div class="d-flex align-items-center gap-2">
+            <img
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+              alt="Sarvodaya Vidyalaya"
+              style="width: 40px; height: 40px; border-radius: 50%"
+            />
+            <div>
+              <h6 class="mb-0" style="font-weight: 700">Sarvodaya Vidyalaya</h6>
+              <small class="text-muted">Excellence in Education</small>
+            </div>
+          </div>
+          <button class="sidebar-close" onclick="toggleSidebar()">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a class="nav-link" href="/">Home</a>
+          <a class="nav-link" href="./about.html">About</a>
+          <a class="nav-link" href="#">Academics</a>
+          <a class="nav-link active" href="#">Admissions</a>
+          <a class="nav-link" href="#">Gallery</a>
+          <a class="nav-link" href="#">Contact</a>
+        </nav>
+
+        <div class="sidebar-actions">
+          <button class="btn login-btn">Login</button>
+          <select class="form-select language-selector">
+            <option>English</option>
+            <option>हिंदी</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Indian Flag Strip -->
+      <div class="flag-strip"></div>
+      <section class="admissions-hero events-hero flex-grow-1">
+        <div class="admissions-overlay"></div>
+        <div class="container custom_container py-lg-5">
+          <div class="admissions-content py-5 my-4">
+            <h1>School Events</h1>
+            <p>
+              Celebrating achievements, fostering creativity, and building
+              memories through our vibrant school events and activities.
+            </p>
+
+            <div class="application-status">
+              <h3>Annual Day 2024</h3>
+              <p class="last-date mb-0">March 15, 2024 | 6:00 PM</p>
+            </div>
+
+            <a href="#" class="apply-now-btn">View Gallery</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Upcoming Events Section -->
+    <section class="py-5">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading text-center mb-4 mb-xl-5">
+          Upcoming Events
+        </h2>
+
+        <div class="row g-4">
+          <!-- Science Exhibition -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="event-info-card bg-white rounded-3 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?w=600"
+                alt="Science Exhibition"
+                class="event-img"
+              />
+              <div class="p-3 p-xl-4">
+                <div class="d-flex align-items-center mb-2">
+                  <span class="px-0 event-date-badge text-primary-blue">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      class="me-1"
+                    >
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="18"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line
+                        x1="16"
+                        y1="2"
+                        x2="16"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="8"
+                        y1="2"
+                        x2="8"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="3"
+                        y1="10"
+                        x2="21"
+                        y2="10"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                    </svg>
+                    March 20, 2024
+                  </span>
+                </div>
+                <h5 class="card-heading mb-2">Science Exhibition</h5>
+                <p
+                  class="card-desc text-black opacity-75 mb-3"
+                  style="font-size: 14px"
+                >
+                  Students showcase innovative science projects and experiments
+                </p>
+                <div class="d-flex align-items-center text-muted">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    class="me-1"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <small>Main Auditorium</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Annual Sports Day -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="event-info-card bg-white rounded-3 overflow-hidden h-100"
+            >
+              <img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/bc38b1f39c-7977f3f1a9daf910f2f7.png"
+                alt="Annual Sports Day"
+                class="event-img"
+              />
+              <div class="p-3 p-xl-4">
+                <div class="d-flex align-items-center mb-2">
+                  <span class="px-0 event-date-badge text-primary-green">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      class="me-1"
+                    >
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="18"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line
+                        x1="16"
+                        y1="2"
+                        x2="16"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="8"
+                        y1="2"
+                        x2="8"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="3"
+                        y1="10"
+                        x2="21"
+                        y2="10"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                    </svg>
+                    March 25, 2024
+                  </span>
+                </div>
+                <h5 class="card-heading mb-2">Annual Sports Day</h5>
+                <p
+                  class="card-desc text-black opacity-75 mb-3"
+                  style="font-size: 14px"
+                >
+                  Track and field events, team sports, and athletic competitions
+                </p>
+                <div class="d-flex align-items-center text-muted">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    class="me-1"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <small>School Playground</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Art & Craft Exhibition -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="event-info-card bg-white rounded-3 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600"
+                alt="Art & Craft Exhibition"
+                class="event-img"
+              />
+              <div class="p-3 p-xl-4">
+                <div class="d-flex align-items-center mb-2">
+                  <span class="px-0 event-date-badge text-primary-blue">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      class="me-1"
+                    >
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="18"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line
+                        x1="16"
+                        y1="2"
+                        x2="16"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="8"
+                        y1="2"
+                        x2="8"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="3"
+                        y1="10"
+                        x2="21"
+                        y2="10"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                    </svg>
+                    April 2, 2024
+                  </span>
+                </div>
+                <h5 class="card-heading mb-2">Art & Craft Exhibition</h5>
+                <p
+                  class="card-desc text-black opacity-75 mb-3"
+                  style="font-size: 14px"
+                >
+                  Creative artwork and handicrafts by talented students
+                </p>
+                <div class="d-flex align-items-center text-muted">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    class="me-1"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <small>Art Gallery</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parent-Teacher Meet -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="event-info-card bg-white rounded-3 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=600"
+                alt="Parent-Teacher Meet"
+                class="event-img"
+              />
+              <div class="p-3 p-xl-4">
+                <div class="d-flex align-items-center mb-2">
+                  <span class="px-0 event-date-badge text-primary-orange">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      class="me-1"
+                    >
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="18"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line
+                        x1="16"
+                        y1="2"
+                        x2="16"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="8"
+                        y1="2"
+                        x2="8"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="3"
+                        y1="10"
+                        x2="21"
+                        y2="10"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                    </svg>
+                    April 6, 2024
+                  </span>
+                </div>
+                <h5 class="card-heading mb-2">Parent-Teacher Meet</h5>
+                <p
+                  class="card-desc text-black opacity-75 mb-3"
+                  style="font-size: 14px"
+                >
+                  Discussion on student progress and academic development
+                </p>
+                <div class="d-flex align-items-center text-muted">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    class="me-1"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <small>Respective Classrooms</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cultural Program -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="event-info-card bg-white rounded-3 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600"
+                alt="Cultural Program"
+                class="event-img"
+              />
+              <div class="p-3 p-xl-4">
+                <div class="d-flex align-items-center mb-2">
+                  <span class="px-0 event-date-badge text-danger">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      class="me-1"
+                    >
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="18"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line
+                        x1="16"
+                        y1="2"
+                        x2="16"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="8"
+                        y1="2"
+                        x2="8"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="3"
+                        y1="10"
+                        x2="21"
+                        y2="10"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                    </svg>
+                    April 16, 2024
+                  </span>
+                </div>
+                <h5 class="card-heading mb-2">Cultural Program</h5>
+                <p
+                  class="card-desc text-black opacity-75 mb-3"
+                  style="font-size: 14px"
+                >
+                  Traditional dance, music, and cultural performances
+                </p>
+                <div class="d-flex align-items-center text-muted">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    class="me-1"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <small>Main Hall</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Graduation Ceremony -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="event-info-card bg-white rounded-3 overflow-hidden h-100"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1627556704302-624286467c65?w=600"
+                alt="Graduation Ceremony"
+                class="event-img"
+              />
+              <div class="p-3 p-xl-4">
+                <div class="d-flex align-items-center mb-2">
+                  <span class="px-0 event-date-badge text-primary-blue">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      class="me-1"
+                    >
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="18"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line
+                        x1="16"
+                        y1="2"
+                        x2="16"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="8"
+                        y1="2"
+                        x2="8"
+                        y2="6"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                      <line
+                        x1="3"
+                        y1="10"
+                        x2="21"
+                        y2="10"
+                        stroke="white"
+                        stroke-width="2"
+                      ></line>
+                    </svg>
+                    April 22, 2024
+                  </span>
+                </div>
+                <h5 class="card-heading mb-2">Graduation Ceremony</h5>
+                <p
+                  class="card-desc text-black opacity-75 mb-3"
+                  style="font-size: 14px"
+                >
+                  Celebrating the achievements of our graduating students
+                </p>
+                <div class="d-flex align-items-center text-muted">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    class="me-1"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <small>Main Auditorium</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Past Events Section -->
+    <section class="py-5" style="background-color: #f9fafb">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading text-center mb-4 mb-xl-5">Past Events</h2>
+        <div class="accordion" id="pastEventsAccordion">
+          <!-- Annual Day 2023 -->
+          <div class="accordion-item border-0 mb-3">
+            <h2 class="accordion-header" id="eventOne">
+              <button
+                class="accordion-button collapsed shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseEventOne"
+                aria-expanded="false"
+                aria-controls="collapseEventOne"
+                style="
+                  background-color: #fff;
+                  border-radius: 8px;
+                  padding: 20px 24px;
+                  color: #2c3e50;
+                "
+              >
+                <div class="w-100">
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <h5 class="mb-1" style="font-weight: 600">
+                      Annual Day 2023
+                    </h5>
+                  </div>
+                  <small class="text-muted"
+                    >December 16, 2023 | Main Auditorium</small
+                  >
+                </div>
+              </button>
+            </h2>
+            <div
+              id="collapseEventOne"
+              class="accordion-collapse collapse"
+              aria-labelledby="eventOne"
+              data-bs-parent="#pastEventsAccordion"
+            >
+              <div
+                class="accordion-body"
+                style="
+                  background-color: #fff;
+                  padding: 0 24px 20px 24px;
+                  border-radius: 0 0 8px 8px;
+                "
+              >
+                A grand celebration showcasing students' talents through
+                cultural performances, dance, music, and drama. The event was
+                attended by over 500 parents and distinguished guests.
+              </div>
+            </div>
+          </div>
+
+          <!-- Independence Day Celebration -->
+          <div class="accordion-item border-0 mb-3">
+            <h2 class="accordion-header" id="eventTwo">
+              <button
+                class="accordion-button collapsed shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseEventTwo"
+                aria-expanded="false"
+                aria-controls="collapseEventTwo"
+                style="
+                  background-color: #fff;
+                  border-radius: 8px;
+                  padding: 20px 24px;
+                  color: #2c3e50;
+                "
+              >
+                <div class="w-100">
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <h5 class="mb-1" style="font-weight: 600">
+                      Independence Day Celebration
+                    </h5>
+                  </div>
+                  <small class="text-muted"
+                    >August 15, 2023 | School Grounds</small
+                  >
+                </div>
+              </button>
+            </h2>
+            <div
+              id="collapseEventTwo"
+              class="accordion-collapse collapse"
+              aria-labelledby="eventTwo"
+              data-bs-parent="#pastEventsAccordion"
+            >
+              <div
+                class="accordion-body"
+                style="
+                  background-color: #fff;
+                  padding: 0 24px 20px 24px;
+                  border-radius: 0 0 8px 8px;
+                "
+              >
+                Patriotic fervor filled the air as students and teachers
+                celebrated India's Independence Day with flag hoisting, cultural
+                programs, and speeches highlighting our nation's journey.
+              </div>
+            </div>
+          </div>
+
+          <!-- Inter-School Sports Meet -->
+          <div class="accordion-item border-0 mb-3">
+            <h2 class="accordion-header" id="eventThree">
+              <button
+                class="accordion-button collapsed shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseEventThree"
+                aria-expanded="false"
+                aria-controls="collapseEventThree"
+                style="
+                  background-color: #fff;
+                  border-radius: 8px;
+                  padding: 20px 24px;
+                  color: #2c3e50;
+                "
+              >
+                <div class="w-100">
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <h5 class="mb-1" style="font-weight: 600">
+                      Inter-School Sports Meet
+                    </h5>
+                  </div>
+                  <small class="text-muted"
+                    >November 10, 2023 | Sports Complex</small
+                  >
+                </div>
+              </button>
+            </h2>
+            <div
+              id="collapseEventThree"
+              class="accordion-collapse collapse"
+              aria-labelledby="eventThree"
+              data-bs-parent="#pastEventsAccordion"
+            >
+              <div
+                class="accordion-body"
+                style="
+                  background-color: #fff;
+                  padding: 0 24px 20px 24px;
+                  border-radius: 0 0 8px 8px;
+                "
+              >
+                Our students competed with 12 other schools in various athletic
+                events, winning 15 medals including 6 gold medals. The event
+                promoted sportsmanship and healthy competition.
+              </div>
+            </div>
+          </div>
+
+          <!-- Science Fair 2023 -->
+          <div class="accordion-item border-0">
+            <h2 class="accordion-header" id="eventFour">
+              <button
+                class="accordion-button collapsed shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseEventFour"
+                aria-expanded="false"
+                aria-controls="collapseEventFour"
+                style="
+                  background-color: #fff;
+                  border-radius: 8px;
+                  padding: 20px 24px;
+                  color: #2c3e50;
+                "
+              >
+                <div class="w-100">
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <h5 class="mb-1" style="font-weight: 600">
+                      Science Fair 2023
+                    </h5>
+                  </div>
+                  <small class="text-muted"
+                    >September 22, 2023 | Science Laboratory</small
+                  >
+                </div>
+              </button>
+            </h2>
+            <div
+              id="collapseEventFour"
+              class="accordion-collapse collapse"
+              aria-labelledby="eventFour"
+              data-bs-parent="#pastEventsAccordion"
+            >
+              <div
+                class="accordion-body"
+                style="
+                  background-color: #fff;
+                  padding: 0 24px 20px 24px;
+                  border-radius: 0 0 8px 8px;
+                "
+              >
+                Students presented innovative science projects and experiments.
+                The fair featured working models, research presentations, and
+                interactive demonstrations that sparked scientific curiosity.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer-section py-5">
+      <div class="container custom_container">
+        <div class="row">
+          <!-- School Info -->
+          <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
+            <div
+              class="footer-brand d-flex align-items-center gap-2 mb-2 mb-sm-3"
+            >
+              <img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+                alt="Sarvodaya Vidyalaya"
+                class="footer-logo"
+              />
+              <div>
+                <h5 class="footer-brand-name mb-0">Sarvodaya Vidyalaya</h5>
+              </div>
+            </div>
+            <p class="footer-tagline pe-xl-5 mb-2 mb-sm-3">
+              Nurturing minds, building futures through quality education and
+              Indian values.
+            </p>
+            <!-- Social Media Icons -->
+            <div class="social-links d-flex gap-3">
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-5 col-sm-6 col-md-2 col-lg-4">
+            <h6 class="footer-heading mb-3">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="#">Academics</a></li>
+              <li><a href="#">Admissions</a></li>
+              <li><a href="#">Faculty</a></li>
+              <li class="mb-0"><a href="#">Events</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="col-7 col-sm-6 col-md-5">
+            <h6 class="footer-heading mb-3">Contact Info</h6>
+            <div class="contact-info">
+              <div class="contact-item d-flex gap-2 mb-2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="contact-icon"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <p class="mb-0">123 Education Street, Delhi - 110001</p>
+              </div>
+              <div class="contact-item d-flex gap-2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="contact-icon"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+                <p class="mb-0">+91 11 2345 6789</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
