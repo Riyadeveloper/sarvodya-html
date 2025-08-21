@@ -21,6 +21,18 @@ body {
     box-sizing: border-box;
 }
 
+.text-primary-orange {
+    color: var(--primary-orange);
+}
+
+.text-primary-blue {
+    color: var(--primary-blue);
+}
+
+.text-primary-green {
+    color: var(--primary-green);
+}
+
 .bg-primary-blue {
     background-color: var(--primary-blue) !important;
 }
@@ -841,7 +853,9 @@ body {
     }
 
     .info-card,
-    .achievements-card {
+    .achievements-card,
+    .infrastructure-card,
+    .award-card {
         max-width: 400px;
         margin: auto;
     }

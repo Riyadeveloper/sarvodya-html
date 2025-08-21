@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarvodaya Vidyalaya - Excellence in Education Since 1965</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/about.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container custom_container py-2">
+        <a class="navbar-brand" href="/">
+          <img
+            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+            alt="Sarvodaya Vidyalaya"
+            class="brand-logo"
+          />
+          <div class="brand-text">
+            <h4>Sarvodaya Vidyalaya</h4>
+            <p>Excellence in Education</p>
+          </div>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" onclick="toggleSidebar()">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./admission.html">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+
+          <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
+            <button class="btn login-btn">Login</button>
+            <select class="form-select language-selector w-auto">
+              <option>English</option>
+              <option>हिंदी</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Mobile Sidebar -->
+    <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
+    <div class="mobile-sidebar">
+      <div class="sidebar-header">
+        <div class="d-flex align-items-center gap-2">
+          <img
+            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+            alt="Sarvodaya Vidyalaya"
+            style="width: 40px; height: 40px; border-radius: 50%"
+          />
+          <div>
+            <h6 class="mb-0" style="font-weight: 700">Sarvodaya Vidyalaya</h6>
+            <small class="text-muted">Excellence in Education</small>
+          </div>
+        </div>
+        <button class="sidebar-close" onclick="toggleSidebar()">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link active" href="#">About</a>
+        <a class="nav-link" href="#">Academics</a>
+        <a class="nav-link" href="./admission.html">Admissions</a>
+        <a class="nav-link" href="#">Gallery</a>
+        <a class="nav-link" href="#">Contact</a>
+      </nav>
+
+      <div class="sidebar-actions">
+        <button class="btn login-btn">Login</button>
+        <select class="form-select language-selector">
+          <option>English</option>
+          <option>हिंदी</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Indian Flag Strip -->
+    <div class="flag-strip"></div>
+    <section class="about-hero flex-grow-1">
+      <div class="about-overlay"></div>
+      <div class="container custom_container py-5 my-xl-5">
+        <div class="about-content py-sm-5 my-4">
+          <h1>About Us</h1>
+          <p class="subtitle mb-0">Excellence in Education Since 1965</p>
+        </div>
+      </div>
+    </section>
+    <!-- Our Journey Section -->
+    <section class="py-5 bg-white">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading text-center mb-2">Our Journey</h2>
+        <p
+          class="text-center text-muted mb-xl-5 pb-xl-4 mb-4 mb-md-0 section-para"
+        >
+          A timeline of growth and achievement
+        </p>
+        <div class="timeline-wrapper position-relative">
+          <!-- Timeline Line -->
+          <div class="timeline-line"></div>
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="row align-items-center justify-content-center">
+              <div class="col-md-5 text-end">
+                <h3 class="timeline-year mb-2">1965 - Foundation</h3>
+                <p class="timeline-desc">
+                  Established with 50 students and 3 teachers in a small
+                  building
+                </p>
+              </div>
+              <div class="col-1 col-xl-2 text-center">
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="col-md-5 mt-3 mt-md-0">
+                <img
+                  src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=400"
+                  alt="School Foundation"
+                  class="timeline-img"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="row align-items-center justify-content-center">
+              <div class="col-md-5 order-md-2 text-start">
+                <h3 class="timeline-year mb-2">1985 - Major Expansion</h3>
+                <p class="timeline-desc">
+                  Added science laboratories and library, enrollment reached 500
+                  students
+                </p>
+              </div>
+              <div class="col-1 col-xl-2 text-center order-md-1">
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="col-md-5 order-md-0 mt-3 mt-md-0">
+                <img
+                  src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400"
+                  alt="School Expansion"
+                  class="timeline-img ms-md-auto"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="row align-items-center justify-content-center">
+              <div class="col-md-5 text-end">
+                <h3 class="timeline-year mb-2">2010 - Digital Revolution</h3>
+                <p class="timeline-desc">
+                  Introduction of computer labs and smart classrooms
+                </p>
+              </div>
+              <div class="col-1 col-xl-2 text-center">
+                <div class="timeline-dot"></div>
+              </div>
+              <div class="col-md-5 mt-3 mt-md-0">
+                <img
+                  src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400"
+                  alt="Digital Education"
+                  class="timeline-img"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Mission & Vision Section -->
+    <section class="py-5" style="background-color: #f9fafb">
+      <div class="container custom_container py-xl-4">
+        <div class="row justify-content-center">
+          <!-- Our Mission -->
+          <div class="col-md-6 mb-4 mb-md-0">
+            <div class="mission-vision-card h-100 p-3 p-sm-4 px-xl-5">
+              <div class="text-center">
+                <div
+                  class="icon-circle mx-auto mb-3"
+                  style="background-color: #ffedd5"
+                >
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#EA580C"
+                    stroke-width="2"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 6v6l4 2"></path>
+                  </svg>
+                </div>
+                <h3 class="card-heading mb-3">Our Mission</h3>
+                <p class="card-desc text-black opacity-75 mb-0">
+                  To provide quality education that empowers students to become
+                  responsible citizens and lifelong learners, fostering academic
+                  excellence while preserving cultural values and promoting
+                  inclusive growth.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Our Vision -->
+          <div class="col-md-6">
+            <div class="mission-vision-card h-100 p-3 p-sm-4 px-xl-5">
+              <div class="text-center">
+                <div
+                  class="icon-circle mx-auto mb-3"
+                  style="background-color: #dcfce7"
+                >
+                  <svg
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#16A34A"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                    ></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </div>
+                <h3 class="card-heading mb-3">Our Vision</h3>
+                <p class="card-desc text-black opacity-75 mb-0">
+                  To be a leading educational institution that nurtures
+                  innovative thinking, character development, and social
+                  responsibility, preparing students to excel in a rapidly
+                  changing global landscape.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Our Leadership Section -->
+    <section class="py-5 bg-white">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading text-center mb-2">Our Leadership</h2>
+        <p class="text-center text-muted mb-4 mb-xl-5 section-para">
+          Meet the dedicated team guiding our institution
+        </p>
+
+        <div class="row justify-content-center px-lg-2 px-xl-0">
+          <!-- Principal -->
+          <div class="col-sm-6 col-lg-4 mb-4 mb-sm-0">
+            <div
+              class="info-card bg-white rounded-3 p-3 p-sm-4 h-100 text-center"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300"
+                alt="Dr. Rajesh Kumar"
+                class="leadership-img mb-3"
+              />
+              <h5 class="card-heading mb-1">Dr. Rajesh Kumar</h5>
+              <p class="text-primary-orange mb-3">Principal</p>
+              <p class="card-desc text-black opacity-75 mb-0">
+                With 25+ years in education, Dr. Kumar leads our institution
+                with vision and dedication to academic excellence.
+              </p>
+            </div>
+          </div>
+
+          <!-- Vice Principal -->
+          <div class="col-sm-6 col-lg-4 mb-4 mb-sm-0">
+            <div
+              class="info-card bg-white rounded-3 p-3 p-sm-4 h-100 text-center"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300"
+                alt="Mrs. Priya Sharma"
+                class="leadership-img mb-3"
+              />
+              <h5 class="card-heading mb-1">Mrs. Priya Sharma</h5>
+              <p class="text-primary-green mb-3">Vice Principal</p>
+              <p class="card-desc text-black opacity-75 mb-0">
+                A passionate educator with expertise in curriculum development
+                and student welfare programs.
+              </p>
+            </div>
+          </div>
+
+          <!-- Academic Head -->
+          <div class="col-sm-6 col-lg-4 mt-sm-4 mt-lg-0">
+            <div
+              class="info-card bg-white rounded-3 p-3 p-sm-4 h-100 text-center"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300"
+                alt="Mr. Arun Patel"
+                class="leadership-img mb-3"
+              />
+              <h5 class="card-heading mb-1">Mr. Arun Patel</h5>
+              <p class="text-primary-blue mb-3">Academic Head</p>
+              <p class="card-desc text-black opacity-75 mb-0">
+                Leading our academic initiatives with innovative teaching
+                methodologies and educational strategies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Our Infrastructure Section -->
+    <section class="py-5" style="background-color: #f9fafb">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading text-center mb-2">Our Infrastructure</h2>
+        <p class="text-center text-muted mb-4 mb-xl-5 section-para">
+          Modern facilities for comprehensive education
+        </p>
+
+        <div class="row g-3 g-sm-4">
+          <!-- Library -->
+          <div class="col-sm-6 col-lg-4">
+            <div
+              class="infrastructure-card position-relative overflow-hidden rounded-3"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600"
+                alt="Library"
+                class="infrastructure-img"
+              />
+              <div class="infrastructure-overlay">
+                <h5 class="infrastructure-title">Library</h5>
+              </div>
+            </div>
+          </div>
+
+          <!-- Science Labs -->
+          <div class="col-sm-6 col-lg-4">
+            <div
+              class="infrastructure-card position-relative overflow-hidden rounded-3"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600"
+                alt="Science Labs"
+                class="infrastructure-img"
+              />
+              <div class="infrastructure-overlay">
+                <h5 class="infrastructure-title">Science Labs</h5>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sports Ground -->
+          <div class="col-sm-6 col-lg-4">
+            <div
+              class="infrastructure-card position-relative overflow-hidden rounded-3"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?w=600"
+                alt="Sports Ground"
+                class="infrastructure-img"
+              />
+              <div class="infrastructure-overlay">
+                <h5 class="infrastructure-title">Sports Ground</h5>
+              </div>
+            </div>
+          </div>
+
+          <!-- Smart Classrooms -->
+          <div class="col-sm-6 col-lg-4">
+            <div
+              class="infrastructure-card position-relative overflow-hidden rounded-3"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600"
+                alt="Smart Classrooms"
+                class="infrastructure-img"
+              />
+              <div class="infrastructure-overlay">
+                <h5 class="infrastructure-title">Smart Classrooms</h5>
+              </div>
+            </div>
+          </div>
+
+          <!-- Auditorium -->
+          <div class="col-sm-6 col-lg-4">
+            <div
+              class="infrastructure-card position-relative overflow-hidden rounded-3"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=600"
+                alt="Auditorium"
+                class="infrastructure-img"
+              />
+              <div class="infrastructure-overlay">
+                <h5 class="infrastructure-title">Auditorium</h5>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cafeteria -->
+          <div class="col-sm-6 col-lg-4">
+            <div
+              class="infrastructure-card position-relative overflow-hidden rounded-3"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=600"
+                alt="Cafeteria"
+                class="infrastructure-img"
+              />
+              <div class="infrastructure-overlay">
+                <h5 class="infrastructure-title">Cafeteria</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Awards & Recognitions Section -->
+    <section class="py-5 bg-white">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading text-center mb-2">Awards & Recognitions</h2>
+        <p class="text-center text-muted mb-4 mb-xl-5 section-para">
+          Celebrating our achievements and milestones
+        </p>
+
+        <div class="row justify-content-center">
+          <!-- 2023 Award -->
+          <div class="col-sm-6 col-lg-4 mb-4 mb-lg-0">
+            <div
+              class="award-card h-100 p-3 p-sm-4"
+              style="background-color: #ffedd5"
+            >
+              <div class="d-flex align-items-center mb-3">
+                <div class="award-icon me-2">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="#EA580C"
+                    stroke="none"
+                  >
+                    <path
+                      d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                    />
+                  </svg>
+                </div>
+                <h5 class="mb-0" style="color: #ea580c; font-weight: 600">
+                  2023
+                </h5>
+              </div>
+              <h5 class="card-heading mb-2">Best Government School</h5>
+              <p
+                class="card-desc text-black opacity-75 mb-0"
+                style="font-size: 14px"
+              >
+                State Education Department Excellence Award for outstanding
+                academic performance
+              </p>
+            </div>
+          </div>
+
+          <!-- 2022 Award -->
+          <div class="col-sm-6 col-lg-4 mb-4 mb-lg-0">
+            <div
+              class="award-card h-100 p-3 p-sm-4"
+              style="background-color: #dcfce7"
+            >
+              <div class="d-flex align-items-center mb-3">
+                <div class="award-icon me-2">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="#16A34A"
+                    stroke="none"
+                  >
+                    <path
+                      d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"
+                    />
+                  </svg>
+                </div>
+                <h5 class="mb-0" style="color: #16a34a; font-weight: 600">
+                  2022
+                </h5>
+              </div>
+              <h5 class="card-heading mb-2">Digital Innovation Award</h5>
+              <p
+                class="card-desc text-black opacity-75 mb-0"
+                style="font-size: 14px"
+              >
+                Recognition for implementing cutting-edge educational technology
+              </p>
+            </div>
+          </div>
+
+          <!-- 2021 Award -->
+          <div class="col-sm-6 col-lg-4">
+            <div
+              class="award-card h-100 p-3 p-sm-4"
+              style="background-color: #dbeafe"
+            >
+              <div class="d-flex align-items-center mb-3">
+                <div class="award-icon me-2">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="#2563EB"
+                    stroke="none"
+                  >
+                    <path
+                      d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                    />
+                  </svg>
+                </div>
+                <h5 class="mb-0" style="color: #2563eb; font-weight: 600">
+                  2021
+                </h5>
+              </div>
+              <h5 class="card-heading mb-2">Environmental Excellence</h5>
+              <p
+                class="card-desc text-black opacity-75 mb-0"
+                style="font-size: 14px"
+              >
+                Green School Certification for sustainable practices and
+                environmental education
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer-section py-5">
+      <div class="container custom_container">
+        <div class="row">
+          <!-- School Info -->
+          <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
+            <div
+              class="footer-brand d-flex align-items-center gap-2 mb-2 mb-sm-3"
+            >
+              <img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+                alt="Sarvodaya Vidyalaya"
+                class="footer-logo"
+              />
+              <div>
+                <h5 class="footer-brand-name mb-0">Sarvodaya Vidyalaya</h5>
+              </div>
+            </div>
+            <p class="footer-tagline pe-xl-5 mb-2 mb-sm-3">
+              Nurturing minds, building futures through quality education and
+              Indian values.
+            </p>
+            <!-- Social Media Icons -->
+            <div class="social-links d-flex gap-3">
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-5 col-sm-6 col-md-2 col-lg-4">
+            <h6 class="footer-heading mb-3">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="#">Academics</a></li>
+              <li><a href="./admission.html">Admissions</a></li>
+              <li><a href="#">Faculty</a></li>
+              <li class="mb-0"><a href="#">Events</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="col-7 col-sm-6 col-md-5">
+            <h6 class="footer-heading mb-3">Contact Info</h6>
+            <div class="contact-info">
+              <div class="contact-item d-flex gap-2 mb-2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="contact-icon"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <p class="mb-0">123 Education Street, Delhi - 110001</p>
+              </div>
+              <div class="contact-item d-flex gap-2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="contact-icon"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+                <p class="mb-0">+91 11 2345 6789</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
