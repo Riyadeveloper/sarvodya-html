@@ -854,7 +854,8 @@ body {
     .info-card,
     .achievements-card,
     .infrastructure-card,
-    .award-card {
+    .award-card,
+    .faculty-card {
         max-width: 400px;
         margin: auto;
     }
