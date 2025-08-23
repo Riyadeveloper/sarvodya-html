@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarvodaya Vidyalaya - Contact Us</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/contact.css" />
+    <link rel="stylesheet" href="./assets/css/about.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container custom_container py-2">
+        <a class="navbar-brand" href="/">
+          <img
+            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+            alt="Sarvodaya Vidyalaya"
+            class="brand-logo"
+          />
+          <div class="brand-text">
+            <h4>Sarvodaya Vidyalaya</h4>
+            <p>Excellence in Education</p>
+          </div>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" onclick="toggleSidebar()">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./academics.html">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./admission.html">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
+            <button class="btn login-btn">Login</button>
+            <select class="form-select language-selector w-auto">
+              <option>English</option>
+              <option>हिंदी</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- Mobile Sidebar -->
+    <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
+    <div class="mobile-sidebar">
+      <div class="sidebar-header">
+        <div class="d-flex align-items-center gap-2">
+          <img
+            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+            alt="Sarvodaya Vidyalaya"
+            style="width: 40px; height: 40px; border-radius: 50%"
+          />
+          <div>
+            <h6 class="mb-0" style="font-weight: 700">Sarvodaya Vidyalaya</h6>
+            <small class="text-muted">Excellence in Education</small>
+          </div>
+        </div>
+        <button class="sidebar-close" onclick="toggleSidebar()">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="./about.html">About</a>
+        <a class="nav-link" href="./academics.html">Academics</a>
+        <a class="nav-link" href="./admission.html">Admissions</a>
+        <a class="nav-link" href="#">Gallery</a>
+        <a class="nav-link active" href="./contact.html">Contact</a>
+      </nav>
+
+      <div class="sidebar-actions">
+        <button class="btn login-btn">Login</button>
+        <select class="form-select language-selector">
+          <option>English</option>
+          <option>हिंदी</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Indian Flag Strip -->
+    <div class="flag-strip"></div>
+    <section class="hero-section flex-grow-1">
+      <div class="about-overlay opacity-25"></div>
+      <div class="container custom_container py-5 my-xl-5">
+        <div class="about-content py-sm-5 my-4">
+          <h1>Contact Us</h1>
+          <p class="subtitle mb-0">Get in touch with Sarvodaya Vidyalaya</p>
+        </div>
+      </div>
+    </section>
+    <!-- Get In Touch Section -->
+    <section class="py-5 bg-white">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading text-center mb-2">Get In Touch</h2>
+        <p class="text-center text-muted mb-4 mb-xl-5 section-para">
+          We're here to help and answer any questions you might have
+        </p>
+
+        <div class="row g-4">
+          <!-- Address -->
+          <div class="col-md-6 col-lg-3">
+            <div
+              class="contact-card rounded-3 p-4 text-center h-100"
+              style="background-color: #f9fafb"
+            >
+              <div
+                class="contact-icon mx-auto mb-3"
+                style="background-color: #2563eb"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <h5 class="mb-3" style="font-weight: 600; color: #2c3e50">
+                Address
+              </h5>
+              <p
+                class="mb-0"
+                style="color: #6c757d; font-size: 14px; line-height: 150%"
+              >
+                123 Education Street<br />
+                Bhubaneswar, Odisha<br />
+                751001, India
+              </p>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="col-md-6 col-lg-3">
+            <div
+              class="contact-card rounded-3 p-4 text-center h-100"
+              style="background-color: #f9fafb"
+            >
+              <div
+                class="contact-icon mx-auto mb-3"
+                style="background-color: #ea580c"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+              </div>
+              <h5 class="mb-3" style="font-weight: 600; color: #2c3e50">
+                Phone
+              </h5>
+              <p
+                class="mb-0"
+                style="color: #6c757d; font-size: 14px; line-height: 150%"
+              >
+                +91 674 123 4567<br />
+                +91 674 765 4321
+              </p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="col-md-6 col-lg-3">
+            <div
+              class="contact-card rounded-3 p-4 text-center h-100"
+              style="background-color: #f9fafb"
+            >
+              <div
+                class="contact-icon mx-auto mb-3"
+                style="background-color: #16a34a"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  ></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <h5 class="mb-3" style="font-weight: 600; color: #2c3e50">
+                Email
+              </h5>
+              <p
+                class="mb-0"
+                style="color: #6c757d; font-size: 14px; line-height: 150%"
+              >
+                info@sarvodayaschool.edu.in<br />
+                principal@sarvodayaschool.edu.in
+              </p>
+            </div>
+          </div>
+
+          <!-- Office Hours -->
+          <div class="col-md-6 col-lg-3">
+            <div
+              class="contact-card rounded-3 p-4 text-center h-100"
+              style="background-color: #f9fafb"
+            >
+              <div
+                class="contact-icon mx-auto mb-3"
+                style="background-color: #f59e0b"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <h5 class="mb-3" style="font-weight: 600; color: #2c3e50">
+                Office Hours
+              </h5>
+              <p
+                class="mb-0"
+                style="color: #6c757d; font-size: 14px; line-height: 150%"
+              >
+                Mon - Fri: 8:00 AM - 5:00 PM<br />
+                Sat: 9:00 AM - 1:00 PM
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Form Section -->
+    <section class="py-5" style="background-color: #f9fafb">
+      <div class="container custom_container py-xl-4">
+        <div class="row g-xl-5 flex-row-reverse">
+          <!-- Contact Form -->
+          <div class="col-lg-6">
+            <div class="contact-form-card bg-white rounded-3 p-3 p-sm-4 p-md-5">
+              <h3
+                class="mb-3 mb-sm-4"
+                style="font-size: 28px; font-weight: 700; color: #2c3e50"
+              >
+                Send us a Message
+              </h3>
+
+              <form id="contactForm">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Full Name *</label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      placeholder="Enter your name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Phone Number *</label>
+                    <input
+                      type="tel"
+                      class="form-control custom-input"
+                      placeholder="Enter your phone"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Email Address *</label>
+                    <input
+                      type="email"
+                      class="form-control custom-input"
+                      placeholder="Enter your email"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Message *</label>
+                    <textarea
+                      class="form-control custom-input"
+                      rows="5"
+                      placeholder="Enter your message"
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="robotCheck"
+                        required
+                      />
+                      <label class="form-check-label" for="robotCheck">
+                        I'm not a robot 🤖
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn submit-btn" id="submitBtn">
+                      <span class="btn-text">
+                        <svg
+                          width="20"
+                          height="20"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          class="me-2"
+                        >
+                          <line x1="22" y1="2" x2="11" y2="13"></line>
+                          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                        Send Message
+                      </span>
+                      <span class="btn-loading d-none">
+                        <span
+                          class="spinner-border spinner-border-sm me-2"
+                          role="status"
+                        ></span>
+                        Sending...
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="col-lg-6">
+            <div class="map-wrapper h-100">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3740.0217620443506!2d85.81593931491625!3d20.296059386395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1909d2d5170aa5%3A0xfc580e2b68b33fa8!2sBhubaneswar%2C%20Odisha!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style="border: 0; border-radius: 8px; min-height: 500px"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body text-center p-4">
+            <div class="success-icon mx-auto mb-3">
+              <svg
+                width="60"
+                height="60"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#16A34A"
+                stroke-width="2"
+              >
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h4 class="mb-3">Message Sent Successfully!</h4>
+            <p class="text-muted mb-4">
+              Thank you for contacting us. We'll get back to you soon.
+            </p>
+            <button
+              type="button"
+              class="btn btn-primary px-4"
+              data-bs-dismiss="modal"
+            >
+              OK
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Connect With Us Section -->
+    <section class="py-5">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading text-center mb-4">Connect With Us</h2>
+
+        <div class="social-icons d-flex justify-content-center gap-4">
+          <!-- Facebook -->
+          <a href="#" class="social-icon-link">
+            <div class="social-icon" style="background-color: #1877f2">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                />
+              </svg>
+            </div>
+          </a>
+
+          <!-- Twitter -->
+          <a href="#" class="social-icon-link">
+            <div class="social-icon" style="background-color: #1da1f2">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                />
+              </svg>
+            </div>
+          </a>
+
+          <!-- YouTube -->
+          <a href="#" class="social-icon-link">
+            <div class="social-icon" style="background-color: #ff0000">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                />
+              </svg>
+            </div>
+          </a>
+
+          <!-- Instagram -->
+          <a href="#" class="social-icon-link">
+            <div
+              class="social-icon"
+              style="
+                background: linear-gradient(
+                  45deg,
+                  #405de6,
+                  #5851db,
+                  #833ab4,
+                  #c13584,
+                  #e1306c,
+                  #fd1d1d
+                );
+              "
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.405a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z"
+                />
+              </svg>
+            </div>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="#" class="social-icon-link">
+            <div class="social-icon" style="background-color: #0077b5">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <footer class="footer-section py-5">
+      <div class="container custom_container">
+        <div class="row">
+          <!-- School Info -->
+          <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
+            <div
+              class="footer-brand d-flex align-items-center gap-2 mb-2 mb-sm-3"
+            >
+              <img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+                alt="Sarvodaya Vidyalaya"
+                class="footer-logo"
+              />
+              <div>
+                <h5 class="footer-brand-name mb-0">Sarvodaya Vidyalaya</h5>
+              </div>
+            </div>
+            <p class="footer-tagline pe-xl-5 mb-2 mb-sm-3">
+              Nurturing minds, building futures through quality education and
+              Indian values.
+            </p>
+            <!-- Social Media Icons -->
+            <div class="social-links d-flex gap-3">
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-5 col-sm-6 col-md-2 col-lg-4">
+            <h6 class="footer-heading mb-3">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./academics.html">Academics</a></li>
+              <li><a href="./admission.html">Admissions</a></li>
+              <li><a href="#">Faculty</a></li>
+              <li class="mb-0"><a href="./events.html">Events</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="col-7 col-sm-6 col-md-5">
+            <h6 class="footer-heading mb-3">Contact Info</h6>
+            <div class="contact-info">
+              <div class="contact-item d-flex gap-2 mb-2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="contact-icon"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <p class="mb-0">123 Education Street, Delhi - 110001</p>
+              </div>
+              <div class="contact-item d-flex gap-2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="contact-icon"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+                <p class="mb-0">+91 11 2345 6789</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./assets/js/main.js"></script>
+    <script>
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const submitBtn = document.getElementById("submitBtn");
+          const btnText = submitBtn.querySelector(".btn-text");
+          const btnLoading = submitBtn.querySelector(".btn-loading");
+
+          // Show loading state
+          btnText.classList.add("d-none");
+          btnLoading.classList.remove("d-none");
+          submitBtn.disabled = true;
+
+          // Simulate form submission
+          setTimeout(() => {
+            // Hide loading state
+            btnText.classList.remove("d-none");
+            btnLoading.classList.add("d-none");
+            submitBtn.disabled = false;
+
+            // Reset form
+            this.reset();
+
+            // Show success modal
+            const successModal = new bootstrap.Modal(
+              document.getElementById("successModal")
+            );
+            successModal.show();
+          }, 2000);
+        });
+    </script>
+  </body>
+</html>
