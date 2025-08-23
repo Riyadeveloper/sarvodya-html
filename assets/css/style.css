@@ -856,7 +856,10 @@ body {
     .infrastructure-card,
     .award-card,
     .faculty-card,
-    .contact-card {
+    .contact-card,
+    .input-group,
+    .gallery-card,
+    .gallery-tabs {
         max-width: 400px;
         margin: auto;
     }

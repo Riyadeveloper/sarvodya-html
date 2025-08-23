@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sarvodaya Vidyalaya - Gallery Showcase</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/gallery.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container custom_container py-2">
+        <a class="navbar-brand" href="/">
+          <img
+            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+            alt="Sarvodaya Vidyalaya"
+            class="brand-logo"
+          />
+          <div class="brand-text">
+            <h4>Sarvodaya Vidyalaya</h4>
+            <p>Excellence in Education</p>
+          </div>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" onclick="toggleSidebar()">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./academics.html">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./admission.html">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
+            <button class="btn login-btn">Login</button>
+            <select class="form-select language-selector w-auto">
+              <option>English</option>
+              <option>हिंदी</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Sidebar -->
+    <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
+    <div class="mobile-sidebar">
+      <div class="sidebar-header">
+        <div class="d-flex align-items-center gap-2">
+          <img
+            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+            alt="Sarvodaya Vidyalaya"
+            style="width: 40px; height: 40px; border-radius: 50%"
+          />
+          <div>
+            <h6 class="mb-0" style="font-weight: 700">Sarvodaya Vidyalaya</h6>
+            <small class="text-muted">Excellence in Education</small>
+          </div>
+        </div>
+        <button class="sidebar-close" onclick="toggleSidebar()">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="./about.html">About</a>
+        <a class="nav-link" href="./academics.html">Academics</a>
+        <a class="nav-link" href="./admission.html">Admissions</a>
+        <a class="nav-link active" href="./gallery.html">Gallery</a>
+        <a class="nav-link" href="./contact.html">Contact</a>
+      </nav>
+
+      <div class="sidebar-actions">
+        <button class="btn login-btn">Login</button>
+        <select class="form-select language-selector">
+          <option>English</option>
+          <option>हिंदी</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Indian Flag Strip -->
+    <div class="flag-strip"></div>
+
+    <!-- Gallery Hero Section -->
+    <section class="py-5 bg-white">
+      <div class="container custom_container py-xl-4">
+        <h1
+          class="text-center mb-3 section-heading"
+          style="color: #2c3e50"
+        >
+          Gallery Showcase
+        </h1>
+        <p
+          class="text-center text-muted section-para mb-0"
+        >
+          Explore our collection of beautiful government school websites,
+          events, campus life, and student achievements
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-5" style="background-color: #f9fafb">
+      <div class="container custom_container py-xl-4">
+        <!-- Search Bar -->
+        <div class="search-wrapper mb-4">
+          <div class="row justify-content-center">
+            <div class="col-sm-9 col-md-6">
+              <div class="input-group">
+                <span class="input-group-text bg-white">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#6c757d"
+                    stroke-width="2"
+                  >
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                  </svg>
+                </span>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Search gallery..."
+                  id="gallerySearch"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery Tabs -->
+        <div
+          class="gallery-tabs d-flex justify-content-center flex-wrap gap-2 mb-3 mb-sm-4"
+        >
+          <button class="tab-btn active" data-filter="all">All</button>
+          <button class="tab-btn" data-filter="events">Events</button>
+          <button class="tab-btn" data-filter="campus">Campus</button>
+          <button class="tab-btn" data-filter="students">Students</button>
+          <button class="tab-btn" data-filter="competitions">
+            Competitions
+          </button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="row g-4" id="galleryGrid">
+          <!-- Gallery items will be dynamically inserted here -->
+        </div>
+
+        <!-- Pagination -->
+        <nav aria-label="Gallery pagination" class="mt-4">
+          <ul class="pagination justify-content-center">
+            <!-- Pagination will be dynamically generated by JavaScript -->
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="modal fade" id="galleryModal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" id="galleryModalTitle">Image Title</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body p-0">
+            <img src="" alt="" class="w-100" id="modalImage" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-section py-5">
+      <div class="container custom_container">
+        <div class="row">
+          <!-- School Info -->
+          <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
+            <div
+              class="footer-brand d-flex align-items-center gap-2 mb-2 mb-sm-3"
+            >
+              <img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7b50ab13e8-73e045316cdab584ad80.png"
+                alt="Sarvodaya Vidyalaya"
+                class="footer-logo"
+              />
+              <div>
+                <h5 class="footer-brand-name mb-0">Sarvodaya Vidyalaya</h5>
+              </div>
+            </div>
+            <p class="footer-tagline pe-xl-5 mb-2 mb-sm-3">
+              Nurturing minds, building futures through quality education and
+              Indian values.
+            </p>
+            <!-- Social Media Icons -->
+            <div class="social-links d-flex gap-3">
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-5 col-sm-6 col-md-2 col-lg-4">
+            <h6 class="footer-heading mb-3">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="./about.html">About Us</a></li>
+              <li><a href="./academics.html">Academics</a></li>
+              <li><a href="./admission.html">Admissions</a></li>
+              <li><a href="#">Faculty</a></li>
+              <li class="mb-0"><a href="./events.html">Events</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="col-7 col-sm-6 col-md-5">
+            <h6 class="footer-heading mb-3">Contact Info</h6>
+            <div class="contact-info">
+              <div class="contact-item d-flex gap-2 mb-2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="contact-icon"
+                >
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                  ></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <p class="mb-0">123 Education Street, Delhi - 110001</p>
+              </div>
+              <div class="contact-item d-flex gap-2">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  class="contact-icon"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+                <p class="mb-0">+91 11 2345 6789</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/gallery.js"></script>
+  </body>
+</html>
