@@ -25,8 +25,10 @@
   </head>
   <body>
     <main class="main_parent flex-column d-flex">
+      <div class="top-background"></div>
+      <div class="top-2-background"></div>
       <!-- Navbar -->
-      <nav class="navbar navbar-expand-lg navbar-light">
+      <nav class="navbar navbar-expand-lg flex-column navbar-light">
         <div class="container custom_container py-2">
           <a class="navbar-brand" href="/">
             <img
@@ -39,7 +41,12 @@
               <p>Excellence in Education</p>
             </div>
           </a>
-
+          <img
+            class="d-none d-md-block hed_logo"
+            style="max-width: 310px"
+            src="https://www.gmuniversity.ac.in/assets/icons/odisha.png"
+            alt="logo"
+          />
           <!-- Mobile Menu Toggle -->
           <button class="mobile-menu-toggle" onclick="toggleSidebar()">
             <svg
@@ -55,43 +62,45 @@
               <line x1="3" y1="18" x2="21" y2="18"></line>
             </svg>
           </button>
+        </div>
+        <!-- Desktop Navigation -->
+        <div
+          class="collapse navbar-collapse w-100 container custom_container py-lg-2"
+          id="navbarNav"
+        >
+          <ul
+            class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0 w-100"
+          >
+            <li class="nav-item">
+              <a class="nav-link active" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./academics.html">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./admission.html">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
 
-          <!-- Desktop Navigation -->
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" href="/">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./about.html">About</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./academics.html">Academics</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./admission.html">Admissions</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./gallery.html">Gallery</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./contact.html">Contact</a>
-              </li>
-            </ul>
-
-            <div
-              class="navbar-actions d-flex align-items-center gap-2 gap-xl-3"
-            >
-              <a href="./contact.html" class="btn login-btn">Login</a>
-              <select class="form-select language-selector w-auto">
-                <option>English</option>
-                <option>हिंदी</option>
-              </select>
-            </div>
+          <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
+            <a href="./contact.html" class="btn login-btn">Login</a>
+            <select class="form-select language-selector w-auto">
+              <option>English</option>
+              <option>हिंदी</option>
+            </select>
           </div>
         </div>
       </nav>
-
+      <div class="top-3-background"></div>
       <!-- Mobile Sidebar -->
       <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
       <div class="mobile-sidebar">
@@ -141,7 +150,7 @@
       </div>
 
       <!-- Indian Flag Strip -->
-      <div class="flag-strip"></div>
+      <!-- <div class="flag-strip"></div> -->
 
       <!-- Hero Section -->
       <section class="hero-section flex-grow-1">
@@ -160,29 +169,70 @@
     </main>
     <section class="principal-section py-5">
       <div class="container custom_container py-xl-4">
-        <div
-          class="d-flex flex-column flex-sm-row align-items-center gap-3 gap-sm-4 gap-xl-5"
-        >
-          <div>
-            <img
-              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400"
-              alt="Dr. Priya Sharma"
-              class="principal-img"
-            />
-          </div>
-          <div class="w-full ps-xl-3 text-center text-sm-start">
-            <h2 class="section-heading">Principal's Welcome</h2>
-            <p class="section-para">
+        <div class="row">
+          <div class="col-lg-6">
+            <div
+              class="d-flex flex-column flex-sm-row align-items-center gap-3 gap-xl-4"
+            >
+              <div>
+                <img
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400"
+                  alt="Dr. Priya Sharma"
+                  class="principal-img"
+                />
+              </div>
+              <div class="w-full text-center text-sm-start">
+                <h2 class="section-heading justify-content-sm-start">
+                  <img
+                    style="max-width: 32px"
+                    src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+                    alt="heading-tag"
+                  />
+                  Principal's Welcome
+                </h2>
+                <p class="section-para mt-3 mt-xl-4 d-lg-none">
+                  "Welcome to Sarvodaya Vidyalaya, where we believe every child
+                  has the potential to excel. Our dedicated faculty and
+                  comprehensive curriculum ensure that students not only achieve
+                  academic excellence but also develop strong moral values and
+                  leadership qualities."
+                </p>
+                <div class="principal-info">
+                  <h5 class="card-heading mb-1">Dr. Priya Sharma</h5>
+                  <p class="card-desc">Principal</p>
+                </div>
+              </div>
+            </div>
+            <p class="section-para mt-3 mt-xl-4 d-none d-lg-block">
               "Welcome to Sarvodaya Vidyalaya, where we believe every child has
               the potential to excel. Our dedicated faculty and comprehensive
               curriculum ensure that students not only achieve academic
               excellence but also develop strong moral values and leadership
               qualities."
             </p>
-            <div class="principal-info">
-              <h5 class="card-heading mb-1">Dr. Priya Sharma</h5>
-              <p class="card-desc">Principal</p>
-            </div>
+          </div>
+          <div class="col-lg-6 mt-3 mt-lg-0">
+            <p class="section-para mb-0 text-center text-sm-start">
+              Gangadhar Meher University (GMU), Sambalpur, came into existence
+              on the 30th of May 2015 as a unitary institution of higher
+              learning [The Government of Odisha Order No.11598/HE Dated
+              30.05.2015]. That was a momentous event for the people and student
+              community of Western Odisha for the fulfillment of their long
+              cherished dream and aspirations. The newly formed University
+              replaced the erstwhile Gangadhar Meher College (Autonomous).
+              Consequently, the entire teaching and non-teaching staff of G.M.
+              College were deployed to G.M. University and became the
+              stakeholders of the newly formed GMU. This transition was indeed
+              the crowning glory for an institution that had a humble beginning
+              at its inception way back in the pre-independence era. Gangadhar
+              Meher College, one of the oldest and the largest in Odisha, owes
+              its origin in 1944 to the strong initiative, determination and
+              tireless efforts of the people, including intellectuals and
+              academicians of Sambalpur, and their intense yearning for quality
+              education. Initially known as Sambalpur College, it was later
+              renamed in 1949 as Gangadhar Meher College after Gangadhar Meher,
+              a renowned Odia poet and a worthy son of the soil...
+            </p>
           </div>
         </div>
       </div>
@@ -264,8 +314,15 @@
     <section class="notices-events-section py-5">
       <div class="container custom_container py-xl-4">
         <div class="row justify-content-between">
-          <div class="col-md-6 col-xl-5 mb-4 mb-sm-0">
-            <h2 class="section-heading mb-4">Notices & Announcements</h2>
+          <div class="col-md-6 col-xl-5 mb-4 mb-md-0">
+            <h2 class="section-heading mb-4 justify-content-start">
+              <img
+                style="max-width: 32px"
+                src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+                alt="heading-tag"
+              />
+              Notices & Announcements
+            </h2>
             <div class="notices-wrapper">
               <div class="notice-item border-orange">
                 <div class="notice-date">15 Jan 2024</div>
@@ -301,7 +358,14 @@
             </div>
           </div>
           <div class="col-md-6">
-            <h2 class="section-heading mb-4">Upcoming Events</h2>
+            <h2 class="section-heading mb-4 justify-content-start">
+              <img
+                style="max-width: 32px"
+                src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+                alt="heading-tag"
+              />
+              Upcoming Events
+            </h2>
             <div class="events-wrapper">
               <div class="event-card event-card-1">
                 <div class="event-header">
@@ -342,7 +406,14 @@
     </section>
     <section class="school-gallery-section py-5 text-center">
       <div class="container custom_container py-xl-4">
-        <h2 class="section-heading">School Gallery</h2>
+        <h2 class="section-heading">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          School Gallery
+        </h2>
         <p class="section-para">Glimpses of our vibrant school life</p>
         <div class="row px-lg-2 px-xl-0 mt-4 mt-xl-5">
           <div class="col-6 col-md-4 col-lg-2">
@@ -409,7 +480,14 @@
     </section>
     <section class="py-5 text-center">
       <div class="container custom_container py-xl-4">
-        <h2 class="section-heading">Our Achievements</h2>
+        <h2 class="section-heading">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          Our Achievements
+        </h2>
         <p class="section-para">
           Celebrating excellence in academics and co-curricular activities
         </p>
@@ -458,7 +536,14 @@
     </section>
     <section class="reviews-section py-5 text-center">
       <div class="container custom_container py-xl-4">
-        <h2 class="section-heading">What People Say</h2>
+        <h2 class="section-heading">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          What People Say
+        </h2>
         <p class="section-para">Hear from our students and parents</p>
         <div class="row justify-content-center mt-4 mt-xl-5 px-lg-2 px-xl-0">
           <div class="col-sm-6 col-lg-4">
@@ -531,7 +616,14 @@
     </section>
     <section class="py-5 text-center">
       <div class="container custom_container py-xl-4">
-        <h2 class="section-heading">Departments</h2>
+        <h2 class="section-heading">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          Departments
+        </h2>
         <p class="section-para mb-0">
           Celebrating excellence in academics and co-curricular activities
         </p>
@@ -704,7 +796,14 @@
     </section>
     <section class="alumni-section py-5 text-center">
       <div class="container custom_container py-xl-4">
-        <h2 class="section-heading">Honored Alumni</h2>
+        <h2 class="section-heading">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          Honored Alumni
+        </h2>
         <p class="section-para mb-0">
           Celebrating the achievements of our distinguished alumni
         </p>
@@ -875,8 +974,9 @@
         </div>
       </div>
     </section>
-    <footer class="footer-section py-5">
-      <div class="container custom_container">
+    <footer class="footer-section">
+      <div class="border-f-t"></div>
+      <div class="container custom_container py-5">
         <div class="row">
           <!-- School Info -->
           <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
@@ -990,6 +1090,7 @@
           </div>
         </div>
       </div>
+      <div class="border-f-b"></div>
     </footer>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
