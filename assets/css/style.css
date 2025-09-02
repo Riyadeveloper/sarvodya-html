@@ -1149,7 +1149,7 @@ body {
     }
 
     .section-heading {
-        font-size: 1.5rem;
+        font-size: 22px;
     }
 
     .info-card,
@@ -1190,5 +1190,16 @@ body {
 
     .departments-scroll {
         animation-duration: 3s;
+    }
+}
+
+@media (max-width:374.98px) {
+    .section-heading {
+        font-size: 19px;
+        gap: 4px;
+    }
+
+    .section-heading img {
+        max-width: 20px !important;
     }
 }

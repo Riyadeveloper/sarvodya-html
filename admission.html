@@ -15,8 +15,10 @@
   </head>
   <body>
     <main class="main_parent flex-column d-flex">
+      <div class="top-background"></div>
+      <div class="top-2-background"></div>
       <!-- Navbar -->
-      <nav class="navbar navbar-expand-lg navbar-light">
+      <nav class="navbar navbar-expand-lg flex-column navbar-light">
         <div class="container custom_container py-2">
           <a class="navbar-brand" href="/">
             <img
@@ -29,7 +31,12 @@
               <p>Excellence in Education</p>
             </div>
           </a>
-
+          <img
+            class="d-none d-md-block hed_logo"
+            style="max-width: 310px"
+            src="https://www.gmuniversity.ac.in/assets/icons/odisha.png"
+            alt="logo"
+          />
           <!-- Mobile Menu Toggle -->
           <button class="mobile-menu-toggle" onclick="toggleSidebar()">
             <svg
@@ -45,43 +52,45 @@
               <line x1="3" y1="18" x2="21" y2="18"></line>
             </svg>
           </button>
+        </div>
+        <!-- Desktop Navigation -->
+        <div
+          class="collapse navbar-collapse w-100 container custom_container py-lg-2"
+          id="navbarNav"
+        >
+          <ul
+            class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0 w-100"
+          >
+            <li class="nav-item">
+              <a class="nav-link" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./academics.html">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./admission.html">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
 
-          <!-- Desktop Navigation -->
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
-              <li class="nav-item">
-                <a class="nav-link" href="/">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./about.html">About</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./academics.html">Academics</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link active" href="./admission.html">Admissions</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./gallery.html">Gallery</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./contact.html">Contact</a>
-              </li>
-            </ul>
-
-            <div
-              class="navbar-actions d-flex align-items-center gap-2 gap-xl-3"
-            >
-              <a href="./contact.html" class="btn login-btn">Login</a>
-              <select class="form-select language-selector w-auto">
-                <option>English</option>
-                <option>हिंदी</option>
-              </select>
-            </div>
+          <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
+            <a href="./contact.html" class="btn login-btn">Login</a>
+            <select class="form-select language-selector w-auto">
+              <option>English</option>
+              <option>हिंदी</option>
+            </select>
           </div>
         </div>
       </nav>
-
+      <div class="top-3-background"></div>
       <!-- Mobile Sidebar -->
       <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
       <div class="mobile-sidebar">
@@ -129,9 +138,6 @@
           </select>
         </div>
       </div>
-
-      <!-- Indian Flag Strip -->
-      <div class="flag-strip"></div>
       <section class="admissions-hero flex-grow-1">
         <div class="admissions-overlay"></div>
         <div class="container custom_container">
@@ -155,6 +161,11 @@
     <section class="py-5">
       <div class="container custom_container py-xl-4">
         <h2 class="section-heading text-center mb-4 mb-xl-5">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
           Admission Process
         </h2>
         <div class="row justify-content-center">
@@ -306,6 +317,11 @@
     <section class="py-5 criteria-section">
       <div class="container custom_container py-xl-4">
         <h2 class="section-heading text-center mb-4 mb-xl-5">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
           Eligibility Criteria
         </h2>
 
@@ -374,6 +390,11 @@
     <section class="py-5 bg-white">
       <div class="container custom_container py-xl-4">
         <h2 class="section-heading text-center mb-4 mb-xl-5">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
           Important Dates
         </h2>
         <div
@@ -399,7 +420,7 @@
                 </th>
                 <th
                   scope="col"
-                  class="border-0 py-3 px-4 "
+                  class="border-0 py-3 px-4"
                   style="font-weight: 600; color: #374151"
                 >
                   Status
@@ -414,7 +435,7 @@
                 <td class="py-3 px-4" style="color: #374151">
                   January 15, 2024
                 </td>
-                <td class="py-3 px-4 ">
+                <td class="py-3 px-4">
                   <span
                     class="badge rounded-pill"
                     style="
@@ -432,7 +453,7 @@
                   Last Date for Application
                 </td>
                 <td class="py-3 px-4" style="color: #374151">March 31, 2024</td>
-                <td class="py-3 px-4 ">
+                <td class="py-3 px-4">
                   <span
                     class="badge rounded-pill"
                     style="
@@ -452,7 +473,7 @@
                 <td class="py-3 px-4" style="color: #374151">
                   April 5-10, 2024
                 </td>
-                <td class="py-3 px-4 ">
+                <td class="py-3 px-4">
                   <span
                     class="badge rounded-pill"
                     style="
@@ -470,7 +491,7 @@
                   Merit List Publication
                 </td>
                 <td class="py-3 px-4" style="color: #374151">April 15, 2024</td>
-                <td class="py-3 px-4 ">
+                <td class="py-3 px-4">
                   <span
                     class="badge rounded-pill"
                     style="
@@ -490,7 +511,7 @@
                 <td class="py-3 px-4" style="color: #374151">
                   April 20-25, 2024
                 </td>
-                <td class="py-3 px-4 ">
+                <td class="py-3 px-4">
                   <span
                     class="badge rounded-pill"
                     style="
@@ -511,6 +532,11 @@
     <section class="py-5" style="background-color: #f9fafb">
       <div class="container custom_container py-xl-4">
         <h2 class="section-heading text-center mb-4 mb-xl-5">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
           Downloadable Forms
         </h2>
         <div class="row justify-content-center px-lg-2 px-xl-0">
@@ -606,6 +632,11 @@
     <section class="py-5 bg-white">
       <div class="container custom_container py-xl-4">
         <h2 class="section-heading text-center mb-4 mb-xl-5">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
           Frequently Asked Questions
         </h2>
 
@@ -784,8 +815,9 @@
         </div>
       </div>
     </section>
-    <footer class="footer-section py-5">
-      <div class="container custom_container">
+    <footer class="footer-section">
+      <div class="border-f-t"></div>
+      <div class="container custom_container py-5">
         <div class="row">
           <!-- School Info -->
           <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
@@ -899,6 +931,7 @@
           </div>
         </div>
       </div>
+      <div class="border-f-b"></div>
     </footer>
 
     <script

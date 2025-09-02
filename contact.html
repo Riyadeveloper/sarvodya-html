@@ -15,8 +15,10 @@
     <link rel="stylesheet" href="./assets/css/about.css" />
   </head>
   <body>
+    <div class="top-background"></div>
+    <div class="top-2-background"></div>
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light">
+    <nav class="navbar navbar-expand-lg flex-column navbar-light">
       <div class="container custom_container py-2">
         <a class="navbar-brand" href="/">
           <img
@@ -29,7 +31,12 @@
             <p>Excellence in Education</p>
           </div>
         </a>
-
+        <img
+          class="d-none d-md-block hed_logo"
+          style="max-width: 310px"
+          src="https://www.gmuniversity.ac.in/assets/icons/odisha.png"
+          alt="logo"
+        />
         <!-- Mobile Menu Toggle -->
         <button class="mobile-menu-toggle" onclick="toggleSidebar()">
           <svg
@@ -45,40 +52,43 @@
             <line x1="3" y1="18" x2="21" y2="18"></line>
           </svg>
         </button>
+      </div>
+      <!-- Desktop Navigation -->
+      <div
+        class="collapse navbar-collapse w-100 container custom_container py-lg-2"
+        id="navbarNav"
+      >
+        <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0 w-100">
+          <li class="nav-item">
+            <a class="nav-link" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./academics.html">Academics</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./admission.html">Admissions</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="./contact.html">Contact</a>
+          </li>
+        </ul>
 
-        <!-- Desktop Navigation -->
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
-            <li class="nav-item">
-              <a class="nav-link" href="/">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./about.html">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./academics.html">Academics</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./admission.html">Admissions</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./gallery.html">Gallery</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="./contact.html">Contact</a>
-            </li>
-          </ul>
-
-          <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
-            <a href="./contact.html" class="btn login-btn">Login</a>
-            <select class="form-select language-selector w-auto">
-              <option>English</option>
-              <option>हिंदी</option>
-            </select>
-          </div>
+        <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
+          <a href="./contact.html" class="btn login-btn">Login</a>
+          <select class="form-select language-selector w-auto">
+            <option>English</option>
+            <option>हिंदी</option>
+          </select>
         </div>
       </div>
     </nav>
+    <div class="top-3-background"></div>
     <!-- Mobile Sidebar -->
     <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
     <div class="mobile-sidebar">
@@ -126,9 +136,6 @@
         </select>
       </div>
     </div>
-
-    <!-- Indian Flag Strip -->
-    <div class="flag-strip"></div>
     <section class="hero-section flex-grow-1">
       <div class="about-overlay opacity-25"></div>
       <div class="container custom_container py-5 my-xl-5">
@@ -141,7 +148,14 @@
     <!-- Get In Touch Section -->
     <section class="py-5 bg-white">
       <div class="container custom_container py-xl-4">
-        <h2 class="section-heading text-center mb-2">Get In Touch</h2>
+        <h2 class="section-heading text-center mb-2">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          Get In Touch
+        </h2>
         <p class="text-center text-muted mb-4 mb-xl-5 section-para">
           We're here to help and answer any questions you might have
         </p>
@@ -446,8 +460,14 @@
     <!-- Connect With Us Section -->
     <section class="py-5">
       <div class="container custom_container py-xl-4">
-        <h2 class="section-heading text-center mb-4">Connect With Us</h2>
-
+        <h2 class="section-heading text-center mb-4">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          Connect With Us
+        </h2>
         <div class="social-icons d-flex justify-content-center gap-4">
           <!-- Facebook -->
           <a href="#" class="social-icon-link">
@@ -519,8 +539,9 @@
         </div>
       </div>
     </section>
-    <footer class="footer-section py-5">
-      <div class="container custom_container">
+    <footer class="footer-section">
+      <div class="border-f-t"></div>
+      <div class="container custom_container py-5">
         <div class="row">
           <!-- School Info -->
           <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
@@ -634,6 +655,7 @@
           </div>
         </div>
       </div>
+      <div class="border-f-b"></div>
     </footer>
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"

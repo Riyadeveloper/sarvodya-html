@@ -122,7 +122,7 @@
 
 @media (max-width: 767.98px) {
     .curriculum-img-wrapper {
-        min-height: 250px;
+        min-height: auto;
     }
 
     .subject-icon {

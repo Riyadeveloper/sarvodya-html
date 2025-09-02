@@ -16,8 +16,10 @@
   </head>
   <body>
     <main>
+      <div class="top-background"></div>
+      <div class="top-2-background"></div>
       <!-- Navbar -->
-      <nav class="navbar navbar-expand-lg navbar-light">
+      <nav class="navbar navbar-expand-lg flex-column navbar-light">
         <div class="container custom_container py-2">
           <a class="navbar-brand" href="/">
             <img
@@ -30,7 +32,12 @@
               <p>Excellence in Education</p>
             </div>
           </a>
-
+          <img
+            class="d-none d-md-block hed_logo"
+            style="max-width: 310px"
+            src="https://www.gmuniversity.ac.in/assets/icons/odisha.png"
+            alt="logo"
+          />
           <!-- Mobile Menu Toggle -->
           <button class="mobile-menu-toggle" onclick="toggleSidebar()">
             <svg
@@ -46,43 +53,45 @@
               <line x1="3" y1="18" x2="21" y2="18"></line>
             </svg>
           </button>
+        </div>
+        <!-- Desktop Navigation -->
+        <div
+          class="collapse navbar-collapse w-100 container custom_container py-lg-2"
+          id="navbarNav"
+        >
+          <ul
+            class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0 w-100"
+          >
+            <li class="nav-item">
+              <a class="nav-link" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./academics.html">Academics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./admission.html">Admissions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
 
-          <!-- Desktop Navigation -->
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0">
-              <li class="nav-item">
-                <a class="nav-link" href="/">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./about.html">About</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./academics.html">Academics</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./admission.html">Admissions</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./gallery.html">Gallery</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="./contact.html">Contact</a>
-              </li>
-            </ul>
-
-            <div
-              class="navbar-actions d-flex align-items-center gap-2 gap-xl-3"
-            >
-              <a href="./contact.html" class="btn login-btn">Login</a>
-              <select class="form-select language-selector w-auto">
-                <option>English</option>
-                <option>हिंदी</option>
-              </select>
-            </div>
+          <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
+            <a href="./contact.html" class="btn login-btn">Login</a>
+            <select class="form-select language-selector w-auto">
+              <option>English</option>
+              <option>हिंदी</option>
+            </select>
           </div>
         </div>
       </nav>
-
+      <div class="top-3-background"></div>
       <!-- Mobile Sidebar -->
       <div class="sidebar-overlay" onclick="toggleSidebar()"></div>
       <div class="mobile-sidebar">
@@ -130,9 +139,6 @@
           </select>
         </div>
       </div>
-
-      <!-- Indian Flag Strip -->
-      <div class="flag-strip"></div>
       <section class="admissions-hero events-hero flex-grow-1">
         <div class="admissions-overlay"></div>
         <div class="container custom_container py-lg-5">
@@ -157,6 +163,11 @@
     <section class="py-5">
       <div class="container custom_container py-xl-4">
         <h2 class="section-heading text-center mb-4 mb-xl-5">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
           Upcoming Events
         </h2>
 
@@ -670,7 +681,14 @@
     <!-- Past Events Section -->
     <section class="py-5" style="background-color: #f9fafb">
       <div class="container custom_container py-xl-4">
-        <h2 class="section-heading text-center mb-4 mb-xl-5">Past Events</h2>
+        <h2 class="section-heading text-center mb-4 mb-xl-5">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          Past Events
+        </h2>
         <div class="accordion" id="pastEventsAccordion">
           <!-- Annual Day 2023 -->
           <div class="accordion-item border-0 mb-3">
@@ -882,8 +900,9 @@
         </div>
       </div>
     </section>
-    <footer class="footer-section py-5">
-      <div class="container custom_container">
+    <footer class="footer-section">
+      <div class="border-f-t"></div>
+      <div class="container custom_container py-5">
         <div class="row">
           <!-- School Info -->
           <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
@@ -997,6 +1016,7 @@
           </div>
         </div>
       </div>
+      <div class="border-f-b"></div>
     </footer>
 
     <script
