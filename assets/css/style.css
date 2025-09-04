@@ -370,7 +370,8 @@ body {
 .school-gallery-section,
 .reviews-section,
 .criteria-section,
-.alumni-section {
+.alumni-section,
+.about-section {
     background-color: #F9FAFB;
 }
 
@@ -404,8 +405,8 @@ body {
 
 .events_height {
     max-height: 410px;
-    overflow-y: auto;
-    overflow-x: clip;
+    overflow: hidden;
+    position: relative;
     scrollbar-width: thin;
     scrollbar-color: #4DCFE6 transparent;
 }
@@ -1089,11 +1090,6 @@ body {
 }
 
 @media (max-width:767.98px) {
-    .events_height {
-        max-height: none;
-        overflow-y: unset;
-    }
-
     .principal-section {
         padding: 3rem 0;
     }

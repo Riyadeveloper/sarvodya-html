@@ -22,6 +22,101 @@
     />
 
     <link rel="stylesheet" href="./assets/css/style.css" />
+    <style>
+      .scroll-inner {
+        animation: verticalScroll 20s linear infinite;
+      }
+      .notices-wrapper .scroll-inner {
+        animation-duration: 25s;
+      }
+      .events-wrapper .scroll-inner {
+        animation-duration: 20s;
+      }
+      .events_height:hover .scroll-inner {
+        animation-play-state: paused;
+      }
+      @keyframes verticalScroll {
+        0% {
+          transform: translateY(0);
+        }
+        100% {
+          transform: translateY(-50%);
+        }
+      }
+      .text-truncate-custom {
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease-in-out;
+      }
+
+      .text-truncate-custom.collapsed {
+        max-height: 120px; /* Show approximately 4-5 lines */
+      }
+
+      .text-truncate-custom.collapsed::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 40px;
+        background: linear-gradient(to bottom, transparent, white);
+      }
+
+      .read-more-btn {
+        background: none;
+        border: none;
+        color: var(--primary-orange);
+        font-weight: 600;
+        font-size: 16px;
+        cursor: pointer;
+        position: relative;
+        padding: 5px 0;
+        margin-top: 10px;
+        transition: all 0.3s ease;
+      }
+
+      .read-more-btn::after {
+        content: "→";
+        margin-left: 5px;
+        display: inline-block;
+        transition: transform 0.3s ease;
+      }
+
+      .read-more-btn:hover {
+        color: #af4105;
+        transform: translateX(5px);
+      }
+
+      .read-more-btn:hover::after {
+        transform: translateX(3px);
+      }
+
+      .read-more-btn.expanded::after {
+        content: "↑";
+        transform: rotate(0deg);
+      }
+
+      .read-more-btn.expanded:hover::after {
+        transform: translateY(-3px);
+      }
+      @media (max-width: 767.98px) {
+        .events_height {
+          overflow-y: auto !important;
+          max-height: none;
+        }
+        .scroll-inner {
+          animation: none !important;
+        }
+        .text-truncate-custom.collapsed {
+          max-height: 100px; /* Show less on mobile */
+        }
+
+        .read-more-btn {
+          font-size: 14px;
+        }
+      }
+    </style>
   </head>
   <body>
     <main class="flex-column d-flex">
@@ -165,72 +260,124 @@
         </div>
       </section>
     </main>
+    <section class="about-section py-5">
+      <div class="container custom_container py-xl-4">
+        <h2 class="section-heading justify-content-start">
+          <img
+            style="max-width: 32px"
+            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+            alt="heading-tag"
+          />
+          About University
+        </h2>
+        <div class="text-content-wrapper">
+          <p
+            class="card-desc text-black opacity-75 text-truncate-custom collapsed"
+            id="aboutText"
+          >
+            Gangadhar Meher University (GMU), Sambalpur,has come into being on
+            the 30th May 2015 by agovernment of Odisha order (no.11598/HE Dated
+            30.05.2015). A long-awaited moment has come to be fulfilled for the
+            youth and people of the region aspiring for higher education. The
+            new university has taken off from the erstwhileGangadhar Meher
+            Autonomous College with the entire teaching and nonteaching staff
+            deployed to the university to discharge immediate academic and
+            administrative duties. This elevation is indeed the crowning glory
+            for an institution whose origin goes back to pre-independent India.
+            The intellectuals and the then administrators formed a trust and
+            through it established a college and named it after the town; thus,
+            Sambalpur College was born in the year 1944. With growth and
+            increased popularity, it was renamed after the literary luminary of
+            the region asGangadhar Meher College in 1949. Science stream was
+            introduced in the year 1957; postgraduate programs were introduced
+            and autonomy granted in 1964 and 1991 respectively. Another landmark
+            was the recognition by the University Grants Commission as the
+            ?College with Potential for Excellence (CPE) and accreditation with
+            ?A? grade by National Assessment and Accreditation Council (NAAC) in
+            2005 and 2015 respectively. Its continuous growth and later
+            upgradation as unitary university is due to its ability to meet the
+            higher educational needs of the students of the region. Students
+            have always made it their first preference college. The application
+            to seat ratio is always impressive, making a case for its continuous
+            expansion. Consequently, the alumni base and support has grown to
+            become one of the best not just in Odisha but in the whole country
+            with many of them rendering distinguished service in the political,
+            bureaucratic, and scientific establishments. The government,
+            acknowledging this legacy, has identified it as a heritage
+            institution. The university currently has 6449 strong student
+            community in 26 PG and 28 UG and 23 PhD programs. E- Governance, IT
+            skill centre, E-resource centre in the already well- stocked and
+            used library, Central Instrumentation Facility, Functional Memoranda
+            of Understanding with national level institutions, 4 IT
+            laboratories, 9 hostels, Well-maintained sports field, 1200 seated
+            auditorium, three storied utility centre with a bank, canteen,
+            creche, stationary, a gym and other allied facilities and a
+            developing second campus along with more than 200 regular,
+            contractual and guest faculties and complementing administrative
+            staff form part of the growth trajectory of this new university with
+            an age old history. Implementing New Education policy with necessary
+            emphasis on Indian Knowledge system (IKS), imparting
+            multidisciplinary education with employable skill sets, establishing
+            industry linkages, striving for cutting edge research and
+            publication and, most important of all, reaching out to the
+            marginalised sections, especially the tribal communities of region,
+            G M University is pursuing its well-defined institutional goals with
+            dedication and commitment, led by the incumbent Vice-Chancellor.
+          </p>
+          <button class="read-more-btn mb-3" onclick="toggleReadMore()">
+            Read More
+          </button>
+        </div>
+        <div class="d-flex gap-2 gap-sm-4 gap-xl-5">
+          <div class="w-100">
+            <img
+              class="w-100"
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/86f296d3c3-003ef6cdb4fdda832d62.png"
+              alt="school"
+            />
+          </div>
+          <div class="w-100">
+            <img
+              class="w-100"
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/156d232c98-4098008bcc21de79b8a0.png"
+              alt="school"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
     <section class="principal-section py-5">
       <div class="container custom_container py-xl-4">
-        <div class="row">
-          <div class="col-lg-6">
-            <div
-              class="d-flex flex-column flex-sm-row align-items-center gap-3 gap-xl-4"
-            >
-              <div>
-                <img
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400"
-                  alt="Dr. Priya Sharma"
-                  class="principal-img"
-                />
-              </div>
-              <div class="w-full text-center text-sm-start">
-                <h2 class="section-heading justify-content-sm-start">
-                  <img
-                    style="max-width: 32px"
-                    src="https://www.gmuniversity.ac.in/assets/icons/single.png"
-                    alt="heading-tag"
-                  />
-                  Principal's Welcome
-                </h2>
-                <p class="section-para mt-3 mt-xl-4 d-lg-none">
-                  "Welcome to Sarvodaya Vidyalaya, where we believe every child
-                  has the potential to excel. Our dedicated faculty and
-                  comprehensive curriculum ensure that students not only achieve
-                  academic excellence but also develop strong moral values and
-                  leadership qualities."
-                </p>
-                <div class="principal-info">
-                  <h5 class="card-heading mb-1">Dr. Priya Sharma</h5>
-                  <p class="card-desc">Principal</p>
-                </div>
-              </div>
-            </div>
-            <p class="section-para mt-3 mt-xl-4 d-none d-lg-block">
+        <div
+          class="d-flex flex-column flex-sm-row align-items-center gap-3 gap-sm-4 gap-xl-5"
+        >
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400"
+              alt="Dr. Priya Sharma"
+              class="principal-img"
+            />
+          </div>
+          <div class="w-full ps-xl-3 text-center text-sm-start">
+            <h2 class="section-heading justify-content-start">
+              <img
+                style="max-width: 32px"
+                src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+                alt="heading-tag"
+              />
+              Principal's Welcome
+            </h2>
+            <p class="section-para">
               "Welcome to Sarvodaya Vidyalaya, where we believe every child has
               the potential to excel. Our dedicated faculty and comprehensive
               curriculum ensure that students not only achieve academic
               excellence but also develop strong moral values and leadership
               qualities."
             </p>
-          </div>
-          <div class="col-lg-6 mt-3 mt-lg-0">
-            <p class="section-para mb-0 text-center text-sm-start">
-              Gangadhar Meher University (GMU), Sambalpur, came into existence
-              on the 30th of May 2015 as a unitary institution of higher
-              learning [The Government of Odisha Order No.11598/HE Dated
-              30.05.2015]. That was a momentous event for the people and student
-              community of Western Odisha for the fulfillment of their long
-              cherished dream and aspirations. The newly formed University
-              replaced the erstwhile Gangadhar Meher College (Autonomous).
-              Consequently, the entire teaching and non-teaching staff of G.M.
-              College were deployed to G.M. University and became the
-              stakeholders of the newly formed GMU. This transition was indeed
-              the crowning glory for an institution that had a humble beginning
-              at its inception way back in the pre-independence era. Gangadhar
-              Meher College, one of the oldest and the largest in Odisha, owes
-              its origin in 1944 to the strong initiative, determination and
-              tireless efforts of the people, including intellectuals and
-              academicians of Sambalpur, and their intense yearning for quality
-              education. Initially known as Sambalpur College, it was later
-              renamed in 1949 as Gangadhar Meher College after Gangadhar Meher,
-              a renowned Odia poet and a worthy son of the soil...
-            </p>
+            <div class="principal-info">
+              <h5 class="card-heading mb-1">Dr. Priya Sharma</h5>
+              <p class="card-desc">Principal</p>
+            </div>
           </div>
         </div>
       </div>
@@ -322,36 +469,40 @@
               Notices & Announcements
             </h2>
             <div class="notices-wrapper events_height">
-              <div class="notice-item border-orange">
-                <div class="notice-date">15 Jan 2024</div>
-                <h5 class="card-heading mb-1">
-                  Annual Sports Day Registration
-                </h5>
-                <p class="notice-desc">
-                  Registration open for annual sports day events. Last date:
-                  25th Jan
-                </p>
-              </div>
-              <div class="notice-item border-blue">
-                <div class="notice-date">12 Jan 2024</div>
-                <h5 class="card-heading mb-1">Parent-Teacher Meeting</h5>
-                <p class="notice-desc">
-                  Monthly PTM scheduled for 20th January 2024
-                </p>
-              </div>
-              <div class="notice-item border-green">
-                <div class="notice-date">10 Jan 2024</div>
-                <h5 class="card-heading mb-1">Science Exhibition Results</h5>
-                <p class="notice-desc">
-                  Winners of inter-school science exhibition announced
-                </p>
-              </div>
-              <div class="notice-item border-purple">
-                <div class="notice-date">8 Jan 2024</div>
-                <h5 class="card-heading mb-1">Mid-term Examination Schedule</h5>
-                <p class="notice-desc">
-                  Detailed schedule for mid-term exams published
-                </p>
+              <div class="scroll-inner d-flex flex-column gap-3 mb-3">
+                <div class="notice-item border-orange">
+                  <div class="notice-date">15 Jan 2024</div>
+                  <h5 class="card-heading mb-1">
+                    Annual Sports Day Registration
+                  </h5>
+                  <p class="notice-desc">
+                    Registration open for annual sports day events. Last date:
+                    25th Jan
+                  </p>
+                </div>
+                <div class="notice-item border-blue">
+                  <div class="notice-date">12 Jan 2024</div>
+                  <h5 class="card-heading mb-1">Parent-Teacher Meeting</h5>
+                  <p class="notice-desc">
+                    Monthly PTM scheduled for 20th January 2024
+                  </p>
+                </div>
+                <div class="notice-item border-green">
+                  <div class="notice-date">10 Jan 2024</div>
+                  <h5 class="card-heading mb-1">Science Exhibition Results</h5>
+                  <p class="notice-desc">
+                    Winners of inter-school science exhibition announced
+                  </p>
+                </div>
+                <div class="notice-item border-purple">
+                  <div class="notice-date">8 Jan 2024</div>
+                  <h5 class="card-heading mb-1">
+                    Mid-term Examination Schedule
+                  </h5>
+                  <p class="notice-desc">
+                    Detailed schedule for mid-term exams published
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -365,36 +516,40 @@
               Upcoming Events
             </h2>
             <div class="events-wrapper events_height">
-              <div class="event-card event-card-1">
-                <div class="event-header">
-                  <div>
-                    <span class="event-date-badge text-white">25 JAN </span>
-                    <h5 class="card-heading mb-1 mt-2">
-                      Republic Day Celebration
-                    </h5>
-                    <p class="event-desc">Flag hoisting and cultural program</p>
+              <div class="scroll-inner d-flex flex-column gap-3 mb-3">
+                <div class="event-card event-card-1">
+                  <div class="event-header">
+                    <div>
+                      <span class="event-date-badge text-white">25 JAN </span>
+                      <h5 class="card-heading mb-1 mt-2">
+                        Republic Day Celebration
+                      </h5>
+                      <p class="event-desc">
+                        Flag hoisting and cultural program
+                      </p>
+                    </div>
+                    <span class="event-time">9:00 AM</span>
                   </div>
-                  <span class="event-time">9:00 AM</span>
                 </div>
-              </div>
-              <div class="event-card event-card-2">
-                <div class="event-header">
-                  <div>
-                    <span class="event-date-badge text-white">5 FEB </span>
-                    <h5 class="card-heading mb-1 mt-2">Science Fair 2024</h5>
-                    <p class="event-desc">Student project exhibitions</p>
+                <div class="event-card event-card-2">
+                  <div class="event-header">
+                    <div>
+                      <span class="event-date-badge text-white">5 FEB </span>
+                      <h5 class="card-heading mb-1 mt-2">Science Fair 2024</h5>
+                      <p class="event-desc">Student project exhibitions</p>
+                    </div>
+                    <span class="event-time">10:00 AM</span>
                   </div>
-                  <span class="event-time">10:00 AM</span>
                 </div>
-              </div>
-              <div class="event-card event-card-3">
-                <div class="event-header">
-                  <div>
-                    <span class="event-date-badge text-white">14 FEB </span>
-                    <h5 class="card-heading mb-1 mt-2">Annual Sports Day</h5>
-                    <p class="event-desc">Inter-house sports competition</p>
+                <div class="event-card event-card-3">
+                  <div class="event-header">
+                    <div>
+                      <span class="event-date-badge text-white">14 FEB </span>
+                      <h5 class="card-heading mb-1 mt-2">Annual Sports Day</h5>
+                      <p class="event-desc">Inter-house sports competition</p>
+                    </div>
+                    <span class="event-time">11:00 AM</span>
                   </div>
-                  <span class="event-time">11:00 AM</span>
                 </div>
               </div>
             </div>
@@ -1099,5 +1254,83 @@
     <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
     <script src="./assets/js/main.js"></script>
     <script src="./assets/js/slider.js"></script>
+    <script>
+      function toggleReadMore() {
+        const textElement = document.getElementById("aboutText");
+        const btn = document.querySelector(".read-more-btn");
+
+        if (textElement.classList.contains("collapsed")) {
+          // Expand
+          textElement.classList.remove("collapsed");
+          btn.classList.add("expanded");
+          btn.textContent = "Read Less";
+
+          // Smooth scroll to view expanded content
+          setTimeout(() => {
+            textElement.scrollIntoView({
+              behavior: "smooth",
+              block: "nearest",
+            });
+          }, 100);
+        } else {
+          // Collapse
+          textElement.classList.add("collapsed");
+          btn.classList.remove("expanded");
+          btn.textContent = "Read More";
+        }
+      }
+
+      // Optional: Auto-detect if text needs read more button
+      document.addEventListener("DOMContentLoaded", function () {
+        const textElement = document.getElementById("aboutText");
+        const btn = document.querySelector(".read-more-btn");
+
+        // Check if text is actually overflowing
+        const tempDiv = document.createElement("div");
+        tempDiv.style.position = "absolute";
+        tempDiv.style.visibility = "hidden";
+        tempDiv.style.width = textElement.offsetWidth + "px";
+        tempDiv.innerHTML = textElement.innerHTML;
+        document.body.appendChild(tempDiv);
+
+        if (tempDiv.offsetHeight <= 120) {
+          // Text is short enough, hide read more button
+          btn.style.display = "none";
+          textElement.classList.remove("collapsed");
+        }
+
+        document.body.removeChild(tempDiv);
+      });
+      document.addEventListener("DOMContentLoaded", function () {
+        if (window.innerWidth > 767) {
+          const noticesContainer = document.querySelector(
+            ".notices-wrapper.events_height"
+          );
+          if (noticesContainer) {
+            const notices = noticesContainer.innerHTML;
+            noticesContainer.innerHTML =
+              '<div class="scroll-inner">' + notices + notices + "</div>";
+          }
+          const eventsContainer = document.querySelector(
+            ".events-wrapper.events_height"
+          );
+          if (eventsContainer) {
+            const events = eventsContainer.innerHTML;
+            eventsContainer.innerHTML =
+              '<div class="scroll-inner">' + events + events + "</div>";
+          }
+        }
+      });
+      window.addEventListener("resize", function () {
+        if (window.innerWidth <= 991) {
+          document.querySelectorAll(".scroll-inner").forEach((el) => {
+            if (el.parentElement) {
+              el.parentElement.innerHTML =
+                el.innerHTML.split("</div></div>")[0] + "</div>";
+            }
+          });
+        }
+      });
+    </script>
   </body>
 </html>
