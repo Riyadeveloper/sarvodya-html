@@ -20,7 +20,11 @@
       type="text/css"
       href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
     />
-
+    <link
+      rel="shortcut icon"
+      href="./assets/images/png/favicon.png"
+      type="image/x-icon"
+    />
     <link rel="stylesheet" href="./assets/css/style.css" />
     <style>
       .scroll-inner {
@@ -71,7 +75,6 @@
         font-size: 16px;
         cursor: pointer;
         position: relative;
-        padding: 5px 0;
         margin-top: 10px;
         transition: all 0.3s ease;
       }
@@ -159,39 +162,43 @@
           </button>
         </div>
         <!-- Desktop Navigation -->
-        <div
-          class="collapse navbar-collapse w-100 container custom_container py-lg-2"
-          id="navbarNav"
-        >
-          <ul
-            class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0 w-100"
+        <div class="w-100" style="background-color: #e6edf4">
+          <div
+            class="collapse navbar-collapse w-100 container custom_container py-lg-2"
+            id="navbarNav"
           >
-            <li class="nav-item">
-              <a class="nav-link active" href="/">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./about.html">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./academics.html">Academics</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./admission.html">Admissions</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./gallery.html">Gallery</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="./contact.html">Contact</a>
-            </li>
-          </ul>
+            <ul
+              class="navbar-nav mx-auto d-flex gap-3 gap-xl-4 pt-4 pt-lg-0 w-100"
+            >
+              <li class="nav-item">
+                <a class="nav-link active" href="/">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./academics.html">Academics</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./admission.html">Admissions</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./gallery.html">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contact.html">Contact</a>
+              </li>
+            </ul>
 
-          <div class="navbar-actions d-flex align-items-center gap-2 gap-xl-3">
-            <a href="./contact.html" class="btn login-btn">Login</a>
-            <select class="form-select language-selector w-auto">
-              <option>English</option>
-              <option>हिंदी</option>
-            </select>
+            <div
+              class="navbar-actions d-flex align-items-center gap-2 gap-xl-3"
+            >
+              <a href="./contact.html" class="btn login-btn">Login</a>
+              <select class="form-select language-selector w-auto">
+                <option>English</option>
+                <option>हिंदी</option>
+              </select>
+            </div>
           </div>
         </div>
       </nav>
@@ -246,119 +253,152 @@
       <!-- Indian Flag Strip -->
       <!-- <div class="flag-strip"></div> -->
       <!-- Hero Section -->
-      <section class="hero-section pb-3 pt-5">
-        <div class="hero-overlay"></div>
-        <div class="container custom_container pt-4 pt-sm-5 mt-xl-5">
-          <div class="hero-content pt-xl-5">
-            <h1>Nurturing Tomorrow's<br />Leaders</h1>
-            <p>
-              Providing quality education with Indian values and modern teaching
-              methods for holistic development of every child.
-            </p>
-            <a href="./admission.html" class="admission-btn">View Admissions</a>
+      <section class="hero-section">
+        <div class="hero-slider">
+          <!-- Slide 1 -->
+          <div
+            class="hero-slide"
+            style="
+              background-image: url('https://storage.googleapis.com/uxpilot-auth.appspot.com/86f296d3c3-003ef6cdb4fdda832d62.png');
+            "
+          >
+            <div class="hero-overlay"></div>
+            <div class="container custom_container">
+              <div class="hero-content pt-5 pb-5 pb-sm-3">
+                <h1 class="animate-fadeInUp">
+                  Nurturing Tomorrow's<br />Leaders
+                </h1>
+                <p class="animate-fadeInUp animation-delay-1 mb-3">
+                  Providing quality education with Indian values and modern
+                  teaching methods for holistic development of every child.
+                </p>
+                <a
+                  href="./admission.html"
+                  class="admission-btn animate-fadeInUp animation-delay-2"
+                  >View Admissions</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="hero-slide"
+            style="
+              background-image: url('https://storage.googleapis.com/uxpilot-auth.appspot.com/156d232c98-4098008bcc21de79b8a0.png');
+            "
+          >
+            <div class="hero-overlay"></div>
+            <div class="container custom_container">
+              <div class="hero-content pt-5 pb-5 pb-sm-3">
+                <h1 class="animate-fadeInUp">
+                  Excellence in<br />Academic Achievement
+                </h1>
+                <p class="animate-fadeInUp animation-delay-1 mb-3">
+                  Empowering students with knowledge, skills, and confidence to
+                  excel in their academic journey and beyond.
+                </p>
+                <a
+                  href="./academics.html"
+                  class="admission-btn animate-fadeInUp animation-delay-2"
+                  >Explore Academics</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div
+            class="hero-slide"
+            style="
+              background-image: url('https://storage.googleapis.com/uxpilot-auth.appspot.com/67e8bb74bd-0815f340a9b5793f50f4.png');
+            "
+          >
+            <div class="hero-overlay"></div>
+            <div class="container custom_container">
+              <div class="hero-content pt-5 pb-5 pb-sm-3">
+                <h1 class="animate-fadeInUp">
+                  Building Character<br />Through Sports
+                </h1>
+                <p class="animate-fadeInUp animation-delay-1 mb-3">
+                  Fostering teamwork, discipline, and healthy competition
+                  through comprehensive sports programs and activities.
+                </p>
+                <a
+                  href="./events.html"
+                  class="admission-btn animate-fadeInUp animation-delay-2"
+                  >View Activities</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div
+            class="hero-slide"
+            style="
+              background-image: url('https://storage.googleapis.com/uxpilot-auth.appspot.com/bc38b1f39c-7977f3f1a9daf910f2f7.png');
+            "
+          >
+            <div class="hero-overlay"></div>
+            <div class="container custom_container">
+              <div class="hero-content pt-5 pb-5 pb-sm-3">
+                <h1 class="animate-fadeInUp">Innovation &<br />Technology</h1>
+                <p class="animate-fadeInUp animation-delay-1 mb-3">
+                  Preparing students for the digital future with
+                  state-of-the-art facilities and modern teaching methodologies.
+                </p>
+                <a
+                  href="./facilities.html"
+                  class="admission-btn animate-fadeInUp animation-delay-2"
+                  >Discover Facilities</a
+                >
+              </div>
+            </div>
           </div>
         </div>
       </section>
+      <div class="top-3-background"></div>
     </main>
-    <section class="about-section py-5">
-      <div class="container custom_container py-xl-4">
-        <h2 class="section-heading justify-content-start">
-          <img
-            style="max-width: 32px"
-            src="https://www.gmuniversity.ac.in/assets/icons/single.png"
-            alt="heading-tag"
-          />
-          About University
-        </h2>
-        <div class="text-content-wrapper">
-          <p
-            class="card-desc text-black opacity-75 text-truncate-custom collapsed"
-            id="aboutText"
-          >
-            Gangadhar Meher University (GMU), Sambalpur,has come into being on
-            the 30th May 2015 by agovernment of Odisha order (no.11598/HE Dated
-            30.05.2015). A long-awaited moment has come to be fulfilled for the
-            youth and people of the region aspiring for higher education. The
-            new university has taken off from the erstwhileGangadhar Meher
-            Autonomous College with the entire teaching and nonteaching staff
-            deployed to the university to discharge immediate academic and
-            administrative duties. This elevation is indeed the crowning glory
-            for an institution whose origin goes back to pre-independent India.
-            The intellectuals and the then administrators formed a trust and
-            through it established a college and named it after the town; thus,
-            Sambalpur College was born in the year 1944. With growth and
-            increased popularity, it was renamed after the literary luminary of
-            the region asGangadhar Meher College in 1949. Science stream was
-            introduced in the year 1957; postgraduate programs were introduced
-            and autonomy granted in 1964 and 1991 respectively. Another landmark
-            was the recognition by the University Grants Commission as the
-            ?College with Potential for Excellence (CPE) and accreditation with
-            ?A? grade by National Assessment and Accreditation Council (NAAC) in
-            2005 and 2015 respectively. Its continuous growth and later
-            upgradation as unitary university is due to its ability to meet the
-            higher educational needs of the students of the region. Students
-            have always made it their first preference college. The application
-            to seat ratio is always impressive, making a case for its continuous
-            expansion. Consequently, the alumni base and support has grown to
-            become one of the best not just in Odisha but in the whole country
-            with many of them rendering distinguished service in the political,
-            bureaucratic, and scientific establishments. The government,
-            acknowledging this legacy, has identified it as a heritage
-            institution. The university currently has 6449 strong student
-            community in 26 PG and 28 UG and 23 PhD programs. E- Governance, IT
-            skill centre, E-resource centre in the already well- stocked and
-            used library, Central Instrumentation Facility, Functional Memoranda
-            of Understanding with national level institutions, 4 IT
-            laboratories, 9 hostels, Well-maintained sports field, 1200 seated
-            auditorium, three storied utility centre with a bank, canteen,
-            creche, stationary, a gym and other allied facilities and a
-            developing second campus along with more than 200 regular,
-            contractual and guest faculties and complementing administrative
-            staff form part of the growth trajectory of this new university with
-            an age old history. Implementing New Education policy with necessary
-            emphasis on Indian Knowledge system (IKS), imparting
-            multidisciplinary education with employable skill sets, establishing
-            industry linkages, striving for cutting edge research and
-            publication and, most important of all, reaching out to the
-            marginalised sections, especially the tribal communities of region,
-            G M University is pursuing its well-defined institutional goals with
-            dedication and commitment, led by the incumbent Vice-Chancellor.
-          </p>
-          <button class="read-more-btn mb-3" onclick="toggleReadMore()">
-            Read More
-          </button>
-        </div>
-        <div class="d-flex gap-2 gap-sm-4 gap-xl-5">
+    <section class="about-section bg-white">
+      <div class="container custom_container py-3">
+        <div class="d-flex flex-column flex-md-row gap-2 gap-sm-4">
           <div class="w-100">
+            <h2 class="section-heading justify-content-start">
+              <img
+                style="max-width: 32px"
+                src="https://www.gmuniversity.ac.in/assets/icons/single.png"
+                alt="heading-tag"
+              />
+              About University
+            </h2>
             <img
+              style="object-fit: cover"
               class="w-100"
               src="https://storage.googleapis.com/uxpilot-auth.appspot.com/86f296d3c3-003ef6cdb4fdda832d62.png"
               alt="school"
             />
+            <div class="text-content-wrapper">
+              <p
+                class="card-desc text-black opacity-75 text-truncate-custom collapsed"
+                id="aboutText"
+              >
+                Gangadhar Meher University (GMU), Sambalpur,has come into being
+                on the 30th May 2015 by agovernment of Odisha order (no.11598/HE
+                Dated 30.05.2015). A long-awaited moment has come to be
+                fulfilled for the youth and people of the region aspiring for
+                higher education. The new university has taken off from the
+                erstwhileGangadhar Meher Autonomous College with the entire
+                teaching and nonteaching staff deployed to the university to
+                discharge immediate academic and administrative duties. This
+                elevation is indeed the crowning glory for an institution whose
+              </p>
+              <button class="read-more-btn" onclick="toggleReadMore()">
+                Read More
+              </button>
+            </div>
           </div>
           <div class="w-100">
-            <img
-              class="w-100"
-              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/156d232c98-4098008bcc21de79b8a0.png"
-              alt="school"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="principal-section py-5">
-      <div class="container custom_container py-xl-4">
-        <div
-          class="d-flex flex-column flex-sm-row align-items-center gap-3 gap-sm-4 gap-xl-5"
-        >
-          <div>
-            <img
-              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400"
-              alt="Dr. Priya Sharma"
-              class="principal-img"
-            />
-          </div>
-          <div class="w-full ps-xl-3 text-center text-sm-start">
             <h2 class="section-heading justify-content-start">
               <img
                 style="max-width: 32px"
@@ -367,7 +407,12 @@
               />
               Principal's Welcome
             </h2>
-            <p class="section-para">
+            <img
+              class="w-100"
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400"
+              alt="school"
+            />
+            <p class="section-para mb-1">
               "Welcome to Sarvodaya Vidyalaya, where we believe every child has
               the potential to excel. Our dedicated faculty and comprehensive
               curriculum ensure that students not only achieve academic
@@ -382,8 +427,8 @@
         </div>
       </div>
     </section>
-    <section class="info-cards-section py-5">
-      <div class="container custom_container py-xl-4">
+    <section class="info-cards-section">
+      <div class="container custom_container py-3">
         <div class="row px-lg-2 px-xl-0">
           <div class="col-sm-6 col-lg-3">
             <article class="info-card bg-white rounded-3 h-100">
@@ -456,8 +501,8 @@
         </div>
       </div>
     </section>
-    <section class="notices-events-section py-5">
-      <div class="container custom_container py-xl-4">
+    <section class="notices-events-section">
+      <div class="container custom_container py-3">
         <div class="row justify-content-between">
           <div class="col-md-6 col-xl-5 mb-4 mb-md-0">
             <h2 class="section-heading mb-4 justify-content-start">
@@ -557,8 +602,8 @@
         </div>
       </div>
     </section>
-    <section class="school-gallery-section py-5 text-center">
-      <div class="container custom_container py-xl-4">
+    <section class="school-gallery-section text-center">
+      <div class="container custom_container py-3">
         <h2 class="section-heading">
           <img
             style="max-width: 32px"
@@ -568,7 +613,7 @@
           School Gallery
         </h2>
         <p class="section-para">Glimpses of our vibrant school life</p>
-        <div class="row px-lg-2 px-xl-0 mt-4 mt-xl-5">
+        <div class="row px-lg-2 px-xl-0 mt-4">
           <div class="col-6 col-md-4 col-lg-2">
             <article class="overflow-hidden rounded-3">
               <img
@@ -624,15 +669,13 @@
             </article>
           </div>
         </div>
-        <a
-          href="./gallery.html"
-          class="admission-btn mt-4 mt-xl-5 bg-primary-blue"
+        <a href="./gallery.html" class="admission-btn mt-4 bg-primary-blue"
           >View Full Gallery</a
         >
       </div>
     </section>
-    <section class="py-5 text-center">
-      <div class="container custom_container py-xl-4">
+    <section class="text-center">
+      <div class="container custom_container py-3">
         <h2 class="section-heading">
           <img
             style="max-width: 32px"
@@ -644,7 +687,7 @@
         <p class="section-para">
           Celebrating excellence in academics and co-curricular activities
         </p>
-        <div class="row justify-content-center mt-4 mt-xl-5">
+        <div class="row justify-content-center mt-4">
           <div class="col-sm-6 col-lg-4">
             <article class="achievements-card rounded-3 h-100 duration-300">
               <img
@@ -687,8 +730,8 @@
         </div>
       </div>
     </section>
-    <section class="reviews-section py-5 text-center">
-      <div class="container custom_container py-xl-4">
+    <section class="reviews-section text-center">
+      <div class="container custom_container py-3">
         <h2 class="section-heading">
           <img
             style="max-width: 32px"
@@ -698,7 +741,7 @@
           What People Say
         </h2>
         <p class="section-para">Hear from our students and parents</p>
-        <div class="row justify-content-center mt-4 mt-xl-5 px-lg-2 px-xl-0">
+        <div class="row justify-content-center mt-4 px-lg-2 px-xl-0">
           <div class="col-sm-6 col-lg-4">
             <article
               class="info-card bg-white rounded-3 h-100 text-start p-3 p-sm-4"
@@ -767,8 +810,8 @@
         </div>
       </div>
     </section>
-    <section class="py-5 text-center">
-      <div class="container custom_container py-xl-4">
+    <section class="text-center">
+      <div class="container custom_container py-3">
         <h2 class="section-heading">
           <img
             style="max-width: 32px"
@@ -947,8 +990,8 @@
         </div>
       </div>
     </section>
-    <section class="alumni-section py-5 text-center">
-      <div class="container custom_container py-xl-4">
+    <section class="alumni-section text-center">
+      <div class="container custom_container py-3">
         <h2 class="section-heading">
           <img
             style="max-width: 32px"
@@ -1129,7 +1172,7 @@
     </section>
     <footer class="footer-section">
       <div class="border-f-t"></div>
-      <div class="container custom_container py-5">
+      <div class="container custom_container py-3">
         <div class="row">
           <!-- School Info -->
           <div class="col-md-5 col-lg-3 mb-4 mb-lg-0">
@@ -1254,6 +1297,7 @@
     <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
     <script src="./assets/js/main.js"></script>
     <script src="./assets/js/slider.js"></script>
+    <script src="./assets/js/hero-slider.js"></script>
     <script>
       function toggleReadMore() {
         const textElement = document.getElementById("aboutText");
