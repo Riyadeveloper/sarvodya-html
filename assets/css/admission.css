@@ -5,6 +5,7 @@
     background-position: center;
     display: flex;
     align-items: center;
+    min-height: 400px;
 }
 
 .admissions-overlay {
@@ -26,28 +27,28 @@
 .admissions-content h1 {
     font-size: 3.5rem;
     font-weight: 700;
-    margin-bottom: 20px;
+    margin-bottom: 8px;
     line-height: 1.2;
 }
 
 .admissions-content p {
     font-size: 1.25rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 8px;
     opacity: 0.95;
 }
 
 .application-status {
     backdrop-filter: blur(3px);
     border-left: 4px solid var(--primary-orange);
-    padding: 20px;
-    margin-bottom: 2rem;
+    padding: 12px;
+    margin-bottom: 12px;
     border-radius: 0 8px 8px 0;
 }
 
 .application-status h3 {
     font-size: 1.5rem;
     font-weight: 600;
-    margin-bottom: 8px;
+    margin-bottom: 0;
     color: #FFD700;
 }
 
@@ -105,6 +106,12 @@
     background-color: transparent !important;
 }
 
+@media (max-width: 1199.98px) {
+    .admissions-hero {
+        min-height: 350px;
+    }
+}
+
 @media (max-width: 991.98px) {
     .admissions-content h1 {
         font-size: 2.5rem;
@@ -125,6 +132,9 @@
 }
 
 @media (max-width: 575.98px) {
+    .notices-hero {
+        min-height: 300px;
+    }
 
     .admissions-content h1 {
         font-size: 2rem;
@@ -148,10 +158,12 @@
     .application-status .last-date {
         font-size: 14px;
     }
-    .accordion-button{
+
+    .accordion-button {
         padding: 12px !important;
     }
-    .accordion-body{
+
+    .accordion-body {
         padding: 0 16px !important;
     }
 }

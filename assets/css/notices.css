@@ -68,7 +68,7 @@
 
 /* Notices Section */
 .notices-section {
-    padding: 60px 0;
+    padding: 16px 0;
 }
 
 /* Filter Bar */
@@ -77,7 +77,7 @@
     border-radius: 12px;
     padding: 24px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-    margin-bottom: 32px;
+    margin-bottom: 16px;
 }
 
 .filter-bar .form-select,
@@ -256,12 +256,13 @@
 .pagination-container {
     display: flex;
     justify-content: center;
-    margin-top: 40px;
+    margin-top: 16px;
 }
 
 .pagination {
     background: white;
     padding: 8px;
+    margin-bottom: 0;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
@@ -343,13 +344,13 @@
     .filter-bar .btn-secondary {
         font-size: 14px;
     }
-}
 
-@media (max-width: 991.98px) {
     .notices-hero {
         min-height: 350px;
     }
+}
 
+@media (max-width: 991.98px) {
     .notices-content h1 {
         font-size: 36px;
     }
@@ -408,10 +409,12 @@
         width: 45px;
         height: 45px;
     }
-    .notice-content{
+
+    .notice-content {
         margin-bottom: 12px;
     }
-    .notice-card{
+
+    .notice-card {
         padding: 12px;
     }
 }

@@ -293,6 +293,15 @@ body {
 .hero-section {
     position: relative;
     overflow: hidden;
+    min-height: 400px;
+}
+
+.hero-section .slick-slider,
+.hero-section .slick-track,
+.hero-section .hero-slide,
+.hero-section .slick-list {
+    align-items: end;
+    min-height: 400px !important;
 }
 
 .hero-slider {
@@ -1073,6 +1082,14 @@ body {
 
 @media (max-width: 1199.98px) {
 
+    .hero-section,
+    .hero-section .slick-slider,
+    .hero-section .slick-track,
+    .hero-section .hero-slide,
+    .hero-section .slick-list {
+        min-height: 350px !important;
+    }
+
     .navbar-brand {
         gap: 8px;
     }
@@ -1290,6 +1307,15 @@ body {
 
 
 @media (max-width:575.98px) {
+
+    .hero-section,
+    .hero-section .slick-slider,
+    .hero-section .slick-track,
+    .hero-section .hero-slide,
+    .hero-section .slick-list {
+        min-height: 350px !important;
+    }
+
     .about-section img {
         max-height: 400px;
     }
