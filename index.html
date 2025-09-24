@@ -25,7 +25,7 @@
       href="./assets/images/png/favicon.png"
       type="image/x-icon"
     />
-    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/style.css" />
     <style>
       .scroll-inner {
         animation: verticalScroll 20s linear infinite;
@@ -104,13 +104,6 @@
         transform: translateY(-3px);
       }
       @media (max-width: 767.98px) {
-        .events_height {
-          overflow-y: auto !important;
-          max-height: none;
-        }
-        .scroll-inner {
-          animation: none !important;
-        }
         .text-truncate-custom.collapsed {
           max-height: 100px; /* Show less on mobile */
         }
@@ -162,7 +155,7 @@
           </button>
         </div>
         <!-- Desktop Navigation -->
-        <div class="w-100" style="background-color: #e6edf4">
+        <div class="w-100" style="background-color: #ea5a0c70">
           <div
             class="collapse navbar-collapse w-100 container custom_container py-lg-2"
             id="navbarNav"
@@ -363,7 +356,7 @@
     <section class="about-section bg-white">
       <div class="container custom_container py-3">
         <div class="d-flex flex-column flex-md-row gap-2 gap-sm-4">
-          <div class="w-100">
+          <div class="w-100 about-card">
             <h2 class="section-heading justify-content-start">
               <img
                 style="max-width: 32px"
@@ -398,7 +391,7 @@
               </button>
             </div>
           </div>
-          <div class="w-100">
+          <div class="w-100 about-card">
             <h2 class="section-heading justify-content-start">
               <img
                 style="max-width: 32px"
@@ -1346,7 +1339,7 @@
         document.body.removeChild(tempDiv);
       });
       document.addEventListener("DOMContentLoaded", function () {
-        if (window.innerWidth > 767) {
+        if (window.innerWidth > 10) {
           const noticesContainer = document.querySelector(
             ".notices-wrapper.events_height"
           );
@@ -1366,7 +1359,7 @@
         }
       });
       window.addEventListener("resize", function () {
-        if (window.innerWidth <= 991) {
+        if (window.innerWidth <= 1920) {
           document.querySelectorAll(".scroll-inner").forEach((el) => {
             if (el.parentElement) {
               el.parentElement.innerHTML =
